@@ -1,23 +1,189 @@
 {
  "project": "台灣住得起嗎 Home Go",
  "site": "https://tw-home-go.github.io/",
- "channel": {"handle": "@twhomego", "id": "UCgXRbuDwAWxxhqOGuHhfnfw"},
+ "channel": {
+  "handle": "@twhomego",
+  "id": "UCgXRbuDwAWxxhqOGuHhfnfw"
+ },
  "counter_site": "homego",
- "goal": {"final": "金流", "gate": "網站每天 ≥1,000 且 YT 每天 ≥1,000 連續 7 天，或單片 ≥10,000", "project": "2027-01-18 前 1,000 人用過試算"},
+ "goal": {
+  "final": "金流",
+  "gate": "網站每天 ≥1,000 且 YT 每天 ≥1,000 連續 7 天，或單片 ≥10,000",
+  "project": "2027-01-18 前 1,000 人用過試算"
+ },
  "monetize_step": 0,
  "metrics": {
-  "2026-12-19": {"asof": "2026-12-19 12:00 台北", "yt_views_total": 804, "yt_views_28d": 804, "subs": 2, "top_video": {"id": "oX1TOsTBmTs", "views": 804, "avg_view_pct": 92}, "sc": {"asof": "2026-12-17", "impr": 0, "clicks": 0}, "site_visits": null, "site_note": "計數 12/19 才裝，12/20 起有數字"}
+  "2026-12-19": {
+   "asof": "2026-12-19 12:00 台北",
+   "yt_views_total": 804,
+   "yt_views_28d": 804,
+   "subs": 2,
+   "top_video": {
+    "id": "oX1TOsTBmTs",
+    "views": 804,
+    "avg_view_pct": 92
+   },
+   "sc": {
+    "asof": "2026-12-17",
+    "impr": 0,
+    "clicks": 0
+   },
+   "site_visits": null,
+   "site_note": "計數 12/19 才裝，12/20 起有數字"
+  }
  },
- "gate": {"site_7d_avg": null, "yt_7d_avg": null, "max_single": 804, "passed": false},
- "interactions": {"2026-12-19": {"yt_comments": "已檢查 0 則未回覆", "share_params": "Search Console 網頁報表無 ?s= 網址（0 曝光，無法判斷）", "forms": "本站沒有表單、沒有後端"}},
+ "gate": {
+  "site_7d_avg": null,
+  "yt_7d_avg": null,
+  "max_single": 804,
+  "passed": false
+ },
+ "interactions": {
+  "2026-12-19": {
+   "yt_comments": "已檢查 0 則未回覆",
+   "share_params": "Search Console 網頁報表無 ?s= 網址（0 曝光，無法判斷）",
+   "forms": "本站沒有表單、沒有後端"
+  }
+ },
  "shorts": [
-  {"d": "2026-12-18", "id": "oX1TOsTBmTs", "topic": "台中空屋 vs 租補 0.47", "views_24h": 804, "music": "Dance Electric（12/19 重新加入，處理中，待下一趟重開編輯器確認）"}
+  {
+   "d": "2026-12-18",
+   "id": "oX1TOsTBmTs",
+   "topic": "台中空屋 vs 租補 0.47",
+   "views_24h": 804,
+   "music": "Dance Electric（12/19 重新加入，處理中，待下一趟重開編輯器確認）"
+  },
+  {
+   "d": "2026-12-19",
+   "id": "ga9E2vP9xTA",
+   "url": "https://youtube.com/shorts/ga9E2vP9xTA",
+   "topic": "空屋同季比只少 2 萬",
+   "style_note": "官方說法卡→四期長條圖→同季比大數字",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "Electric Energy（已送出，處理中，22:00 重開編輯器確認）",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "頻道手機未驗證"
+     },
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（排程時間有限）"
+     }
+    ]
+   }
+  }
  ],
- "articles": [],
- "seo_list": [],
- "music_used": [{"d": "2026-12-19", "video": "oX1TOsTBmTs", "song": "Dance Electric", "style": "electronic"}],
- "music_missing": ["oX1TOsTBmTs（待確認）"],
- "queue": [],
- "run": {},
- "log": []
+ "articles": [
+  {
+   "d": "2026-12-19",
+   "url": "https://tw-home-go.github.io/empty-homes-2025.html",
+   "title": "台灣空屋有多少？2025 下半年 89.5 萬間，跟一年前同季比只少 2 萬間",
+   "kw": "台灣空屋有多少／空屋率",
+   "short": "ga9E2vP9xTA",
+   "index_req": "12/19 配額已滿，未送出",
+   "debate": {
+    "d": "2026-12-19",
+    "ais": [
+     "ChatGPT",
+     "Gemini"
+    ],
+    "missing": "Grok（X 免費額度用完）",
+    "rounds": 2,
+    "idea": "看空屋要比同一季：半年少 86,027，同季只少 19,614（−2.1%）",
+    "killed": [
+     {
+      "idea": "冷氣季基期差造成統計錯覺（Gemini）",
+      "why": "113 與 114 年季節方向相反（+51,750 vs −86,027）"
+     },
+     {
+      "idea": "低用電住宅沒有轉成租屋供給（ChatGPT）",
+      "why": "沒有轉換率資料，無法證偽"
+     }
+    ],
+    "score": {
+     "ChatGPT": {
+      "原創": 8,
+      "可查證": 9,
+      "有人搜": 9,
+      "能追蹤": 10
+     },
+     "Gemini": {
+      "原創": 6,
+      "可查證": 9,
+      "有人搜": 7,
+      "能追蹤": 9
+     }
+    }
+   }
+  }
+ ],
+ "seo_list": [
+  {
+   "title": "台灣空屋有多少？",
+   "url": "https://tw-home-go.github.io/empty-homes-2025.html",
+   "d": "2026-12-19",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新文章"
+  }
+ ],
+ "music_used": [
+  {
+   "d": "2026-12-19",
+   "video": "oX1TOsTBmTs",
+   "song": "Dance Electric",
+   "style": "electronic"
+  },
+  {
+   "d": "2026-12-19",
+   "video": "ga9E2vP9xTA",
+   "song": "Electric Energy",
+   "style": "electronic"
+  }
+ ],
+ "music_missing": [
+  "oX1TOsTBmTs（Dance Electric 12/19 已送出、待確認）",
+  "ga9E2vP9xTA（Electric Energy 12/19 已送出、待確認）"
+ ],
+ "queue": [
+  "22:00：重開兩支影片編輯器確認音訊列看得到歌名",
+  "Search Console 要求建立索引：empty-homes-2025.html、首頁（12/19 單日配額已滿）",
+  "查共用計數 homego 是否開始有數字"
+ ],
+ "run": {
+  "2026-12-19 12:00": {
+   "result": "未完全成功",
+   "done": [
+    "SEO 文章上線",
+    "Shorts 公開 ga9E2vP9xTA",
+    "音樂已送出（待驗收）",
+    "造訪計數白名單 v7 部署＋3 頁加片段",
+    "改善：第一支 804 觀看的 Short 說明欄第一行放官網、加下一集連結"
+   ],
+   "missing": "音樂驗收要等 22:00 重開編輯器看到歌名"
+  }
+ },
+ "log": [
+  {
+   "d": "2026-12-19",
+   "done": "見 run",
+   "stuck": [
+    "Grok 免費額度用完",
+    "Search Console 要求建立索引單日配額已滿",
+    "Shorts『相關影片』欄位點了只跳『大功告成，請重新整理』，重整後仍一樣"
+   ],
+   "fix": "頭一支 92% 看完比例：大數字＋地圖對照有效，延續同格式"
+  }
+ ]
 }
