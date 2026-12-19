@@ -1,0 +1,23 @@
+{
+ "project": "台灣住得起嗎 Home Go",
+ "site": "https://tw-home-go.github.io/",
+ "channel": {"handle": "@twhomego", "id": "UCgXRbuDwAWxxhqOGuHhfnfw"},
+ "counter_site": "homego",
+ "goal": {"final": "金流", "gate": "網站每天 ≥1,000 且 YT 每天 ≥1,000 連續 7 天，或單片 ≥10,000", "project": "2027-01-18 前 1,000 人用過試算"},
+ "monetize_step": 0,
+ "metrics": {
+  "2026-12-19": {"asof": "2026-12-19 12:00 台北", "yt_views_total": 804, "yt_views_28d": 804, "subs": 2, "top_video": {"id": "oX1TOsTBmTs", "views": 804, "avg_view_pct": 92}, "sc": {"asof": "2026-12-17", "impr": 0, "clicks": 0}, "site_visits": null, "site_note": "計數 12/19 才裝，12/20 起有數字"}
+ },
+ "gate": {"site_7d_avg": null, "yt_7d_avg": null, "max_single": 804, "passed": false},
+ "interactions": {"2026-12-19": {"yt_comments": "已檢查 0 則未回覆", "share_params": "Search Console 網頁報表無 ?s= 網址（0 曝光，無法判斷）", "forms": "本站沒有表單、沒有後端"}},
+ "shorts": [
+  {"d": "2026-12-18", "id": "oX1TOsTBmTs", "topic": "台中空屋 vs 租補 0.47", "views_24h": 804, "music": "Dance Electric（12/19 重新加入，處理中，待下一趟重開編輯器確認）"}
+ ],
+ "articles": [],
+ "seo_list": [],
+ "music_used": [{"d": "2026-12-19", "video": "oX1TOsTBmTs", "song": "Dance Electric", "style": "electronic"}],
+ "music_missing": ["oX1TOsTBmTs（待確認）"],
+ "queue": [],
+ "run": {},
+ "log": []
+}
