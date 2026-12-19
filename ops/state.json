@@ -28,20 +28,48 @@
     "impr": 0,
     "clicks": 0
    },
-   "site_visits": null,
+   "site_visits": 9,
    "site_note": "計數 12/19 才裝，12/20 起有數字"
+  },
+  "2026-12-20": {
+   "asof": "2026-12-20 07:10 台北（12/19 22:00 趟延後執行）",
+   "yt_views_28d": 1395,
+   "yt_views_28d_asof": "2026-12-18",
+   "yt_views_48h": 1575,
+   "subs": 2,
+   "top_video": {
+    "id": "oX1TOsTBmTs",
+    "views": 1546
+   },
+   "second_video": {
+    "id": "ga9E2vP9xTA",
+    "views": 29,
+    "avg_view_pct": 71
+   },
+   "sc": {
+    "asof": "2026-12-17",
+    "impr": 0,
+    "clicks": 0
+   },
+   "site_visits_1219": 9,
+   "site_visits_1220_so_far": 4
   }
  },
  "gate": {
   "site_7d_avg": null,
   "yt_7d_avg": null,
-  "max_single": 804,
+  "max_single": 1546,
   "passed": false
  },
  "interactions": {
   "2026-12-19": {
    "yt_comments": "已檢查 0 則未回覆",
    "share_params": "Search Console 網頁報表無 ?s= 網址（0 曝光，無法判斷）",
+   "forms": "本站沒有表單、沒有後端"
+  },
+  "2026-12-20": {
+   "yt_comments": "2 則未回覆（皆在 oX1TOsTBmTs）：@hoshomlee9832「是要21-10嗎？」、@凌塵-t8p「看不懂。說明不夠。」；未代回，草稿見回報，待使用者同意",
+   "share_params": "Search Console 0 曝光，無法判斷；站上沒有分享參數後端",
    "forms": "本站沒有表單、沒有後端"
   }
  },
@@ -51,7 +79,8 @@
    "id": "oX1TOsTBmTs",
    "topic": "台中空屋 vs 租補 0.47",
    "views_24h": 804,
-   "music": "Dance Electric（12/19 重新加入，處理中，待下一趟重開編輯器確認）"
+   "music": "Dance Electric ✅ 已加音樂（12/20 公開頁音樂欄顯示歌名；編輯器顯示含音樂庫音軌）",
+   "views_now": 1546
   },
   {
    "d": "2026-12-19",
@@ -61,7 +90,7 @@
    "style_note": "官方說法卡→四期長條圖→同季比大數字",
    "views_24h": null,
    "views_7d": null,
-   "music": "Electric Energy（已送出，處理中，22:00 重開編輯器確認）",
+   "music": "待加音樂：12/19 送出的 Electric Energy 沒存上（12/20 編輯器無音軌）；12/20 07:05 重新加 Electric Energy，已出現「編輯的影片正在處理中」，待下一趟重開確認",
    "check7": {
     "ok": [
      1,
@@ -80,7 +109,8 @@
       "why": "發片後停留互動未做（排程時間有限）"
      }
     ]
-   }
+   },
+   "views_now": 29
   }
  ],
  "articles": [
@@ -90,7 +120,7 @@
    "title": "台灣空屋有多少？2025 下半年 89.5 萬間，跟一年前同季比只少 2 萬間",
    "kw": "台灣空屋有多少／空屋率",
    "short": "ga9E2vP9xTA",
-   "index_req": "12/19 配額已滿，未送出",
+   "index_req": "12/20 已要求建立索引",
    "debate": {
     "d": "2026-12-19",
     "ais": [
@@ -135,7 +165,8 @@
    "impr": null,
    "clicks": null,
    "pos": null,
-   "tag": "⚪ 新文章"
+   "tag": "⚪ 新文章",
+   "index": "12/20 已要求"
   }
  ],
  "music_used": [
@@ -153,13 +184,13 @@
   }
  ],
  "music_missing": [
-  "oX1TOsTBmTs（Dance Electric 12/19 已送出、待確認）",
-  "ga9E2vP9xTA（Electric Energy 12/19 已送出、待確認）"
+  "ga9E2vP9xTA（Electric Energy 12/20 重送、處理中，待 12:00 重開編輯器確認）"
  ],
  "queue": [
-  "22:00：重開兩支影片編輯器確認音訊列看得到歌名",
-  "Search Console 要求建立索引：empty-homes-2025.html、首頁（12/19 單日配額已滿）",
-  "查共用計數 homego 是否開始有數字"
+  "12:00：重開 ga9E2vP9xTA 編輯器／公開頁，確認音樂欄有 Electric Energy",
+  "Search Console 要求建立索引：track.html（12/20 配額已滿）",
+  "回覆 2 則留言（等使用者同意草稿）；依留言「看不懂」改下一支 Shorts：開頭先講 21-10 的意思",
+  "12/20 新 SEO 文章＋新 Shorts（12:00 趟）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -172,6 +203,11 @@
     "改善：第一支 804 觀看的 Short 說明欄第一行放官網、加下一集連結"
    ],
    "missing": "音樂驗收要等 22:00 重開編輯器看到歌名"
+  },
+  "2026-12-19 22:00": {
+   "ran_at": "2026-12-20 07:02 台北（延後）",
+   "result": "補跑：第一支音樂確認完成；第二支音樂沒存上已重送；首頁已編入索引、文章已要求索引；造訪計數有數字（12/19 9 人）",
+   "missing": "ga9E2vP9xTA 音樂驗收待下一趟"
   }
  },
  "log": [
@@ -184,6 +220,15 @@
     "Shorts『相關影片』欄位點了只跳『大功告成，請重新整理』，重整後仍一樣"
    ],
    "fix": "頭一支 92% 看完比例：大數字＋地圖對照有效，延續同格式"
+  },
+  {
+   "d": "2026-12-20",
+   "done": "見 run 2026-12-19 22:00",
+   "stuck": [
+    "ga9E2vP9xTA 12/19 送出的音樂沒存上（處理中訊息不代表成功）",
+    "track.html 要求索引配額滿"
+   ],
+   "fix": "驗收音樂改看公開觀看頁的「音樂」欄歌名，比編輯器可靠"
   }
  ]
 }
