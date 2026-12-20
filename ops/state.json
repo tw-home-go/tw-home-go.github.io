@@ -52,13 +52,37 @@
     "clicks": 0
    },
    "site_visits_1219": 9,
-   "site_visits_1220_so_far": 4
+   "site_visits_1220_so_far": 4,
+   "noon": {
+    "asof": "2026-12-20 12:15 台北",
+    "yt_views_28d": 1395,
+    "yt_views_28d_asof": "2026-12-18",
+    "yt_views_48h": 1803,
+    "subs": 2,
+    "top_video": {
+     "id": "oX1TOsTBmTs",
+     "views": 1568
+    },
+    "second_video": {
+     "id": "ga9E2vP9xTA",
+     "views": 235,
+     "avg_view_pct": 134
+    },
+    "monthly_viewers": 499,
+    "sc": {
+     "asof": "2026-12-18",
+     "impr": 0,
+     "clicks": 0
+    },
+    "site_visits_1219": 9,
+    "site_visits_1220_so_far": 5
+   }
   }
  },
  "gate": {
   "site_7d_avg": null,
   "yt_7d_avg": null,
-  "max_single": 1546,
+  "max_single": 1568,
   "passed": false
  },
  "interactions": {
@@ -71,6 +95,11 @@
    "yt_comments": "2 則未回覆（皆在 oX1TOsTBmTs）：@hoshomlee9832「是要21-10嗎？」、@凌塵-t8p「看不懂。說明不夠。」；未代回，草稿見回報，待使用者同意",
    "share_params": "Search Console 0 曝光，無法判斷；站上沒有分享參數後端",
    "forms": "本站沒有表單、沒有後端"
+  },
+  "2026-12-20 12:00": {
+   "yt_comments": "仍是 2 則未回覆（同 12/20 早上那 2 則，無新留言）；未代回，等使用者同意草稿",
+   "share_params": "未檢查（Search Console 資料到 12/18 全站 0 曝光，無網頁資料可看）",
+   "forms": "本站沒有表單、沒有後端"
   }
  },
  "shorts": [
@@ -79,8 +108,8 @@
    "id": "oX1TOsTBmTs",
    "topic": "台中空屋 vs 租補 0.47",
    "views_24h": 804,
-   "music": "Dance Electric ✅ 已加音樂（12/20 公開頁音樂欄顯示歌名；編輯器顯示含音樂庫音軌）",
-   "views_now": 1546
+   "music": "Dance Electric ✅ 12/20 12:00 再確認：公開觀看頁音樂欄有 Dance Electric",
+   "views_now": 1568
   },
   {
    "d": "2026-12-19",
@@ -90,7 +119,7 @@
    "style_note": "官方說法卡→四期長條圖→同季比大數字",
    "views_24h": null,
    "views_7d": null,
-   "music": "待加音樂：12/19 送出的 Electric Energy 沒存上（12/20 編輯器無音軌）；12/20 07:05 重新加 Electric Energy，已出現「編輯的影片正在處理中」，待下一趟重開確認",
+   "music": "待確認：12/20 12:30 Chrome 編輯器音訊列有音軌波形＋「含音樂庫音軌」提示，但沒顯示歌名；公開頁音樂欄未顯示",
    "check7": {
     "ok": [
      1,
@@ -110,7 +139,38 @@
      }
     ]
    },
-   "views_now": 29
+   "views_now": 235
+  },
+  {
+   "d": "2026-12-20",
+   "id": "b9pBZ_gsP2s",
+   "url": "https://youtube.com/shorts/b9pBZ_gsP2s",
+   "topic": "台中一戶分一間還差 11.4 萬戶（高雄多 4,771 間）",
+   "bg": "B",
+   "style_note": "B 深色地圖亮台中→長條對比→大數字 11.4 萬戶→高雄亮綠點 +4,771→CTA；開頭把 21−10 算給觀眾看（回應「看不懂」留言）",
+   "title": "台中空屋夠租補家庭住嗎？一戶分一間還差 11.4 萬戶",
+   "views_24h": null,
+   "views_7d": null,
+   "music": "待確認：12/20 12:30 在 Chrome 編輯器加 Electro Ops（YouTube 音樂庫授權），按確認變更後看到「編輯的影片正在處理中」；22:00 重開確認歌名才算完成（內建瀏覽器背景時編輯器一直顯示系統錯誤）",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "頻道手機未驗證"
+     },
+     {
+      "n": 7,
+      "why": "發片後停留互動未做"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -155,6 +215,64 @@
      }
     }
    }
+  },
+  {
+   "d": "2026-12-20",
+   "url": "https://tw-home-go.github.io/taichung-empty-homes.html",
+   "title": "台中空屋有多少？10 萬間低用電住宅，只有領租補 21 萬戶的一半",
+   "kw": "台中空屋有多少／台中租金補貼幾戶",
+   "short": "b9pBZ_gsP2s",
+   "debate": {
+    "d": "2026-12-20",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "一戶分一間：台中還差 114,041 戶；22 縣市只有 6 個不夠分，合計 222,233 戶，台中占 51%",
+    "killed": [
+     {
+      "idea": "空屋與租屋需求沒有對接／媒合失靈（ChatGPT）",
+      "why": "沒有空屋區位與出租意願資料，無法證明"
+     },
+     {
+      "idea": "台中是承載型市場、租補需求池遠超存量（Gemini）",
+      "why": "與選中觀點重疊，改併入「為什麼台中特別缺」段"
+     },
+     {
+      "idea": "產業與大學帶動年輕租屋族（Grok）",
+      "why": "沒有查到可量化的公開數據"
+     }
+    ],
+    "fixes_applied": [
+     "222,233 註明是 6 縣市正數加總、不是全國缺口",
+     "加註低用電住宅與核定戶數都是代理指標",
+     "標題從「少一半」改「只有…的一半」",
+     "兩個行政院口徑 214,181／203,855 並列"
+    ],
+    "score": {
+     "ChatGPT": {
+      "原創": 9,
+      "可查證": 8,
+      "有人搜": 9,
+      "能追蹤": 8
+     },
+     "Gemini": {
+      "原創": 7,
+      "可查證": 6,
+      "有人搜": 8,
+      "能追蹤": 5
+     },
+     "Grok": {
+      "原創": 8,
+      "可查證": 6,
+      "有人搜": 9,
+      "能追蹤": 7
+     }
+    },
+    "note": "ChatGPT 第一輪指出 114 年口徑有 203,855（覆蓋率表），Claude 查證兩表都是行政院官方，並列"
+   }
   }
  ],
  "seo_list": [
@@ -162,11 +280,22 @@
    "title": "台灣空屋有多少？",
    "url": "https://tw-home-go.github.io/empty-homes-2025.html",
    "d": "2026-12-19",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 第 2 天，資料到 12/18 仍 0 曝光（12/20 已要求索引）",
+   "index": "12/20 已要求",
+   "asof": "2026-12-18"
+  },
+  {
+   "title": "台中空屋有多少？",
+   "url": "https://tw-home-go.github.io/taichung-empty-homes.html",
+   "d": "2026-12-20",
    "impr": null,
    "clicks": null,
    "pos": null,
    "tag": "⚪ 新文章",
-   "index": "12/20 已要求"
+   "index": "待要求"
   }
  ],
  "music_used": [
@@ -181,16 +310,26 @@
    "video": "ga9E2vP9xTA",
    "song": "Electric Energy",
    "style": "electronic"
+  },
+  {
+   "d": "2026-12-20",
+   "video": "b9pBZ_gsP2s",
+   "song": "Electro Ops",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
-  "ga9E2vP9xTA（Electric Energy 12/20 重送、處理中，待 12:00 重開編輯器確認）"
+  "b9pBZ_gsP2s（Electro Ops 已送出處理中，22:00 驗收）",
+  "ga9E2vP9xTA（有音軌、歌名未顯示）"
  ],
  "queue": [
-  "12:00：重開 ga9E2vP9xTA 編輯器／公開頁，確認音樂欄有 Electric Energy",
-  "Search Console 要求建立索引：track.html（12/20 配額已滿）",
-  "回覆 2 則留言（等使用者同意草稿）；依留言「看不懂」改下一支 Shorts：開頭先講 21-10 的意思",
-  "12/20 新 SEO 文章＋新 Shorts（12:00 趟）"
+  "22:00：重開 b9pBZ_gsP2s 編輯器（用 Chrome；內建瀏覽器背景時編輯器報錯）確認 Electro Ops 歌名；公開頁音樂欄也看一次",
+  "ga9E2vP9xTA 公開頁音樂欄看有沒有 Electric Energy",
+  "Search Console 要求建立索引：taichung-empty-homes.html（12/20 配額已滿）、track.html",
+  "回覆 2 則留言（等使用者同意草稿）",
+  "12/23 12:30 後讀 b9pBZ_gsP2s 的「在動態消息中顯示」「選擇觀看的比例」寫進 bgtest",
+  "12/21 Shorts 用 G 分屏"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -208,6 +347,18 @@
    "ran_at": "2026-12-20 07:02 台北（延後）",
    "result": "補跑：第一支音樂確認完成；第二支音樂沒存上已重送；首頁已編入索引、文章已要求索引；造訪計數有數字（12/19 9 人）",
    "missing": "ga9E2vP9xTA 音樂驗收待下一趟"
+  },
+  "2026-12-20 12:00": {
+   "result": "未完全成功（音樂待補）",
+   "done": [
+    "互動已收：YT 2 則舊留言、無新互動",
+    "數字：YT 48h 1,803、最高單片 1,568、訂閱 2；SC 到 12/18 0 曝光；造訪 12/19 9、12/20 5",
+    "SEO 文章上線 taichung-empty-homes.html（三方 2 輪辯論）",
+    "Shorts 公開 b9pBZ_gsP2s（背景 B）",
+    "改善：首頁卡片改成一戶分一間還差幾戶＋連到新文章",
+    "oX1TOsTBmTs 音樂再確認 Dance Electric"
+   ],
+   "missing": "音樂驗收：b9pBZ_gsP2s 已送出 Electro Ops（處理中），22:00 重開確認；ga9E2vP9xTA 歌名未顯示"
   }
  },
  "log": [
@@ -229,6 +380,37 @@
     "track.html 要求索引配額滿"
    ],
    "fix": "驗收音樂改看公開觀看頁的「音樂」欄歌名，比編輯器可靠"
+  },
+  {
+   "d": "2026-12-20 12:00",
+   "done": "見 run",
+   "stuck": [
+    "ChatGPT 輸入框殘留別的項目的草稿，第一次送出混進別的對話；改開新對話、先清空再送",
+    "Studio 編輯器在內建瀏覽器背景顯示「糟糕，系統發生錯誤」",
+    "工作區 GitHub API 對這個 repo 沒開權限，改從 Chrome 分頁驗證",
+    "Search Console 要求建立索引單日配額已滿（新文章）",
+    "內建瀏覽器背景時 Studio 編輯器報錯，改用 Chrome 加音樂（暫時切頻道到 Home Go，做完切回租屋供給地圖）"
+   ],
+   "fix": "留言反映看不懂 → 影片與首頁改用減法（一戶分一間還差幾戶），不只講比值"
+  }
+ ],
+ "bgtest": [
+  {
+   "d": "2026-12-20",
+   "v": "b9pBZ_gsP2s",
+   "type": "B",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-23 12:30"
+  }
+ ],
+ "improvements": [
+  {
+   "d": "2026-12-20",
+   "what": "首頁地圖卡片把「空屋全部拿出來也不夠」改成實際數字「一戶分一間，還差 N 戶／還多 N 間」，台中卡片連到新文章",
+   "why": "YT 第一支 1,568 觀看但網站一天個位數造訪，且 2 則留言問「是要21-10嗎」「看不懂」：把比值換成看得懂的減法"
   }
  ]
 }
