@@ -172,7 +172,7 @@ svg.innerHTML=h;
 const word={'緊':'空屋全部拿出來也不夠','平':'空屋和租補家庭差不多','鬆':'空屋比租補家庭多'};
 function show(n){const x=it[n];if(!x)return;svg.querySelectorAll('path').forEach(p=>p.classList.toggle('on',p.dataset.n===n));
   const c=col(x.ratio);$('card').style.setProperty('--cc',c);
-  $('card').innerHTML='<div class="t"><b>'+esc(n)+'</b><em>'+x.ratio+'</em></div><div class="row"><div><b>'+fmt(x.empty)+'</b><span>低用電住宅</span></div><div><b>'+fmt(x.sub)+'</b><span>領租補家庭</span></div></div><p>'+esc(word[x.level])+'。</p><a href="track.html#'+x.link+'">看同類縣市 →</a>'}
+  $('card').innerHTML='<div class="t"><b>'+esc(n)+'</b><em>'+x.ratio+'</em></div><div class="row"><div><b>'+fmt(x.empty)+'</b><span>低用電住宅</span></div><div><b>'+fmt(x.sub)+'</b><span>領租補家庭</span></div></div><p>'+(x.sub>x.empty?'一戶分一間，還差 '+fmt(x.sub-x.empty)+' 戶':'一戶分一間，還多 '+fmt(x.empty-x.sub)+' 間')+'</p><a href="'+(n==='台中市'?'taichung-empty-homes.html':'track.html#'+x.link)+'">'+(n==='台中市'?'台中為什麼不夠 →':'看同類縣市 →')+'</a>'}
 svg.addEventListener('click',e=>{const p=e.target.closest('path');if(p)show(p.dataset.n)});
 show('台中市');
 // 試算
