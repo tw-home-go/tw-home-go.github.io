@@ -77,12 +77,40 @@
     "site_visits_1219": 9,
     "site_visits_1220_so_far": 5
    }
+  },
+  "2026-12-21": {
+   "asof": "2026-12-21 01:40 台北（12/20 22:00 趟延後執行）",
+   "yt_views_28d": 3165,
+   "yt_views_28d_asof": "2026-12-19",
+   "yt_views_48h": 2692,
+   "subs": 2,
+   "monthly_viewers": 1340,
+   "videos_now": {
+    "oX1TOsTBmTs": 1625,
+    "ga9E2vP9xTA": 236,
+    "b9pBZ_gsP2s": 1448
+   },
+   "top_video": {
+    "id": "b9pBZ_gsP2s",
+    "views": 1602,
+    "avg_view_pct": 79,
+    "note": "成效洞察 13 小時；內容清單 1,448"
+   },
+   "sc": {
+    "asof": "2026-12-18",
+    "impr": 0,
+    "clicks": 0
+   },
+   "site_visits": {
+    "2026-12-19": 9,
+    "2026-12-20": 12
+   }
   }
  },
  "gate": {
   "site_7d_avg": null,
   "yt_7d_avg": null,
-  "max_single": 1568,
+  "max_single": 1625,
   "passed": false
  },
  "interactions": {
@@ -100,6 +128,11 @@
    "yt_comments": "仍是 2 則未回覆（同 12/20 早上那 2 則，無新留言）；未代回，等使用者同意草稿",
    "share_params": "未檢查（Search Console 資料到 12/18 全站 0 曝光，無網頁資料可看）",
    "forms": "本站沒有表單、沒有後端"
+  },
+  "2026-12-21 01:40": {
+   "yt_comments": "仍是 2 則未回覆（oX1TOsTBmTs：@hoshomlee9832、@凌塵-t8p），無新留言；未代回，等使用者同意草稿",
+   "share_params": "未檢查（Search Console 資料到 12/18 全站 0 曝光）",
+   "forms": "本站沒有表單、沒有後端"
   }
  },
  "shorts": [
@@ -109,7 +142,7 @@
    "topic": "台中空屋 vs 租補 0.47",
    "views_24h": 804,
    "music": "Dance Electric ✅ 12/20 12:00 再確認：公開觀看頁音樂欄有 Dance Electric",
-   "views_now": 1568
+   "views_now": 1625
   },
   {
    "d": "2026-12-19",
@@ -119,7 +152,7 @@
    "style_note": "官方說法卡→四期長條圖→同季比大數字",
    "views_24h": null,
    "views_7d": null,
-   "music": "待確認：12/20 12:30 Chrome 編輯器音訊列有音軌波形＋「含音樂庫音軌」提示，但沒顯示歌名；公開頁音樂欄未顯示",
+   "music": "待確認：12/21 01:40 公開觀看頁 HTML 沒有音樂欄（oX1TOsTBmTs 有 Dance Electric / TrackTribe 可對照）",
    "check7": {
     "ok": [
      1,
@@ -139,7 +172,7 @@
      }
     ]
    },
-   "views_now": 235
+   "views_now": 236
   },
   {
    "d": "2026-12-20",
@@ -149,9 +182,9 @@
    "bg": "B",
    "style_note": "B 深色地圖亮台中→長條對比→大數字 11.4 萬戶→高雄亮綠點 +4,771→CTA；開頭把 21−10 算給觀眾看（回應「看不懂」留言）",
    "title": "台中空屋夠租補家庭住嗎？一戶分一間還差 11.4 萬戶",
-   "views_24h": null,
+   "views_24h": 1448,
    "views_7d": null,
-   "music": "待確認：12/20 12:30 在 Chrome 編輯器加 Electro Ops（YouTube 音樂庫授權），按確認變更後看到「編輯的影片正在處理中」；22:00 重開確認歌名才算完成（內建瀏覽器背景時編輯器一直顯示系統錯誤）",
+   "music": "待確認：12/21 01:40 編輯器音訊列有波形，但公開觀看頁 HTML 沒有音樂欄（Electro Ops 未顯示）",
    "check7": {
     "ok": [
      1,
@@ -168,6 +201,45 @@
      {
       "n": 7,
       "why": "發片後停留互動未做"
+     }
+    ]
+   },
+   "views_now": 1448
+  },
+  {
+   "d": "2026-12-21",
+   "id": "w5J5kGzNNVE",
+   "url": "https://youtube.com/shorts/w5J5kGzNNVE",
+   "topic": "台北空屋率全國最低，一戶分一間還差 3.9 萬戶；雙北合計差 68,601 戶",
+   "title": "台北空屋夠租補家庭住嗎？一戶分一間還差 3.9 萬戶",
+   "bg": "B",
+   "style_note": "B 深色地圖亮台北→長條對比＋減法 39,144→新北亮點＋6.4%→雙北 68,601→CTA 點頭像",
+   "tags": [
+    "台北空屋",
+    "台北租金補貼",
+    "空屋率",
+    "雙北租屋",
+    "台灣房價"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "music": "待確認：12/21 01:50 Chrome 編輯器加 Beat Your Competition（YouTube 音樂庫），確認變更後看到「編輯的影片正在處理中」；下一趟重開確認歌名",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "頻道手機未驗證"
+     },
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（排程延後到凌晨執行）"
      }
     ]
    }
@@ -273,6 +345,57 @@
     },
     "note": "ChatGPT 第一輪指出 114 年口徑有 203,855（覆蓋率表），Claude 查證兩表都是行政院官方，並列"
    }
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://tw-home-go.github.io/taipei-empty-homes.html",
+   "title": "台北空屋夠租補家庭住嗎？一戶分一間還差 3.9 萬戶",
+   "kw": "台北空屋／台北租金補貼／雙北空屋率",
+   "short": "w5J5kGzNNVE",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "missing": "Grok 第 2 輪免費額度用完",
+    "idea": "台北空屋率 6.4% 全國最低仍不夠分：一戶分一間還差 39,144 戶；雙北合計 177,816 間對 246,417 戶，帳面差 68,601 戶（每戶 0.72 間）",
+    "killed": [
+     {
+      "idea": "台北缺的是能轉成出租的空屋（ChatGPT）",
+      "why": "沒有空屋出租意願或屋況的公開資料"
+     },
+     {
+      "idea": "白天通勤人口讓缺口被算錯（Gemini）",
+      "why": "沒有租補戶實際居住地交叉表"
+     },
+     {
+      "idea": "空屋率最低所以有效空屋更少、缺口超過 3.9 萬（Grok）",
+      "why": "因果無資料證明"
+     }
+    ],
+    "fixes_applied": [
+     "拿掉「搬到新北也補不起來」，改成「雙北合計帳面差 68,601 戶」並說明不是搬遷可行性分析",
+     "統一寫「低度使用（用電）住宅」並註明不等於可出租空屋",
+     "標明兩組數字的統計期別與口徑不同"
+    ],
+    "score": {
+     "ChatGPT": {
+      "原創": 8,
+      "可查證": 9,
+      "有人搜": 9,
+      "能追蹤": 8
+     },
+     "Gemini": {
+      "原創": 4,
+      "可查證": 8,
+      "有人搜": 8,
+      "能追蹤": 7
+     }
+    }
+   }
   }
  ],
  "seo_list": [
@@ -291,6 +414,17 @@
    "title": "台中空屋有多少？",
    "url": "https://tw-home-go.github.io/taichung-empty-homes.html",
    "d": "2026-12-20",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新文章",
+   "index": "12/21 查：已要求建立索引（未編入）",
+   "asof": "2026-12-18"
+  },
+  {
+   "title": "台北空屋夠租補家庭住嗎？",
+   "url": "https://tw-home-go.github.io/taipei-empty-homes.html",
+   "d": "2026-12-21",
    "impr": null,
    "clicks": null,
    "pos": null,
@@ -317,19 +451,26 @@
    "song": "Electro Ops",
    "style": "electronic",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-21",
+   "video": "w5J5kGzNNVE",
+   "song": "Beat Your Competition",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
-  "b9pBZ_gsP2s（Electro Ops 已送出處理中，22:00 驗收）",
-  "ga9E2vP9xTA（有音軌、歌名未顯示）"
+  "w5J5kGzNNVE（Beat Your Competition 已送出處理中，待驗收）",
+  "b9pBZ_gsP2s（有音軌、公開頁歌名未顯示）",
+  "ga9E2vP9xTA（有音軌、公開頁歌名未顯示）"
  ],
  "queue": [
-  "22:00：重開 b9pBZ_gsP2s 編輯器（用 Chrome；內建瀏覽器背景時編輯器報錯）確認 Electro Ops 歌名；公開頁音樂欄也看一次",
-  "ga9E2vP9xTA 公開頁音樂欄看有沒有 Electric Energy",
-  "Search Console 要求建立索引：taichung-empty-homes.html（12/20 配額已滿）、track.html",
+  "下一趟：公開觀看頁 HTML 找 videoAttributeViewModel 確認 w5J5kGzNNVE 的 Beat Your Competition；b9pBZ_gsP2s、ga9E2vP9xTA 仍無歌名就在 Chrome 編輯器換一首有作者資訊的歌（例：TrackTribe）重加",
+  "Search Console 要求建立索引：taipei-empty-homes.html",
   "回覆 2 則留言（等使用者同意草稿）",
-  "12/23 12:30 後讀 b9pBZ_gsP2s 的「在動態消息中顯示」「選擇觀看的比例」寫進 bgtest",
-  "12/21 Shorts 用 G 分屏"
+  "12/23 12:30 後讀 b9pBZ_gsP2s、12/24 讀 w5J5kGzNNVE 的「在動態消息中顯示」「選擇觀看的比例」寫進 bgtest",
+  "12/22（雙日）Shorts 用 G 分屏"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -359,6 +500,19 @@
     "oX1TOsTBmTs 音樂再確認 Dance Electric"
    ],
    "missing": "音樂驗收：b9pBZ_gsP2s 已送出 Electro Ops（處理中），22:00 重開確認；ga9E2vP9xTA 歌名未顯示"
+  },
+  "2026-12-20 22:00": {
+   "ran_at": "2026-12-21 01:34 台北（延後）",
+   "result": "12/21 份已先做：文章＋Shorts 上線，音樂待驗收",
+   "done": [
+    "互動已收：YT 2 則舊留言、無新互動",
+    "數字：YT 28 天 3,165、48h 2,692、訂閱 2；SC 到 12/18 0 曝光；造訪 12/19 9、12/20 12",
+    "SEO 文章 taipei-empty-homes.html（三方辯論 2 輪）",
+    "Shorts w5J5kGzNNVE 公開（背景 B）",
+    "音樂 Beat Your Competition 已送出處理中",
+    "改善：首頁台北、新北卡片連新文章"
+   ],
+   "missing": "音樂驗收（三支：w5J5kGzNNVE、b9pBZ_gsP2s、ga9E2vP9xTA 公開頁都還沒顯示歌名）"
   }
  },
  "log": [
@@ -392,6 +546,16 @@
     "內建瀏覽器背景時 Studio 編輯器報錯，改用 Chrome 加音樂（暫時切頻道到 Home Go，做完切回租屋供給地圖）"
    ],
    "fix": "留言反映看不懂 → 影片與首頁改用減法（一戶分一間還差幾戶），不只講比值"
+  },
+  {
+   "d": "2026-12-21 01:40",
+   "done": "見 run 2026-12-20 22:00",
+   "stuck": [
+    "Grok 第 2 輪免費額度用完",
+    "Chrome 頻道清單第一次沒載出，重開 channel_switcher 才有（暫切 Home Go，做完切回 OpsProof）",
+    "Search Console 網址審查直接網址 404，改用上方搜尋框"
+   ],
+   "fix": "驗收音樂改用 fetch 公開觀看頁 HTML 找 videoAttributeViewModel（oX1TOsTBmTs 有 Dance Electric / TrackTribe，另外兩支沒有）；B 背景台中那支 13 小時 1,602 觀看，延續 B＋減法大數字"
   }
  ],
  "bgtest": [
@@ -404,6 +568,16 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-23 12:30"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "w5J5kGzNNVE",
+   "type": "B",
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-24 02:00"
   }
  ],
  "improvements": [
@@ -411,6 +585,11 @@
    "d": "2026-12-20",
    "what": "首頁地圖卡片把「空屋全部拿出來也不夠」改成實際數字「一戶分一間，還差 N 戶／還多 N 間」，台中卡片連到新文章",
    "why": "YT 第一支 1,568 觀看但網站一天個位數造訪，且 2 則留言問「是要21-10嗎」「看不懂」：把比值換成看得懂的減法"
+  },
+  {
+   "d": "2026-12-21",
+   "what": "首頁地圖：台北、新北卡片的連結改到新文章（台北空屋率最低還不夠／雙北合起來算），追蹤頁加 12/20、12/21 文章紀錄",
+   "why": "YT 48 小時 2,692 觀看，但網站一天只有 12 人造訪：讓點地圖的人直接進到對應城市的答案"
   }
  ]
 }
