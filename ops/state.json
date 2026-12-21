@@ -139,12 +139,42 @@
      "2026-12-21_so_far": 5
     }
    }
+  },
+  "2026-12-22": {
+   "asof": "2026-12-22 05:55 台北（12/21 22:00 趟延後執行）",
+   "yt_views_28d": 6338,
+   "subs": 3,
+   "videos_now": {
+    "oX1TOsTBmTs": 1645,
+    "ga9E2vP9xTA": 244,
+    "b9pBZ_gsP2s": 1895,
+    "w5J5kGzNNVE": 1523,
+    "DC4W31Pff1E": 1210,
+    "-58uPb_j7B8": 1211,
+    "dSbrBxXAGMw": 1184
+   },
+   "yt_total_public_pages": 8912,
+   "top_video": {
+    "id": "b9pBZ_gsP2s",
+    "views": 1895
+   },
+   "sc": {
+    "asof": "2026-12-19",
+    "impr": 0,
+    "clicks": 0
+   },
+   "site_visits": {
+    "2026-12-19": 9,
+    "2026-12-20": 12,
+    "2026-12-21": 11,
+    "2026-12-22_so_far": 3
+   }
   }
  },
  "gate": {
   "site_7d_avg": null,
   "yt_7d_avg": null,
-  "max_single": 1763,
+  "max_single": 1913,
   "passed": false
  },
  "interactions": {
@@ -172,6 +202,12 @@
    "yt_comments": "仍是 2 則未回覆（oX1TOsTBmTs：@hoshomlee9832、@凌塵-t8p），無新留言；未代回，等使用者同意草稿",
    "share_params": "未檢查（Search Console 資料到 12/19 全站 0 曝光，無網頁資料）",
    "forms": "本站沒有表單、沒有後端"
+  },
+  "2026-12-22 05:50": {
+   "yt_comments": "新留言 1 則：@Apple-Ive 在 -58uPb_j7B8「月薪三萬八 房租都很困難 還想買房子」；另 2 則舊留言仍未回覆；都未代回，等使用者同意草稿",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查（Search Console 資料到 12/19 全站 0 曝光）",
+   "forms": "匿名薪資表單 0 筆"
   }
  },
  "shorts": [
@@ -303,7 +339,7 @@
    "views_24h": null,
    "views_7d": null,
    "bg": "B",
-   "music_check": "待 22:00 重開編輯器確認歌名",
+   "music_check": "12/22 05:55 Chrome 編輯器音軌有波形（原檔無聲）＝音樂已在；公開頁未顯示歌名",
    "check7": {
     "ok": [
      1,
@@ -329,8 +365,8 @@
    "line": "②月薪÷房貸",
    "topic": "中位數月薪 38,406 買 980 萬：月付 32,435＝84%；兩人 42%",
    "title": "月薪 3.8 萬買得起房嗎？房貸要繳掉 84% 月薪",
-   "status": "排程 2026-12-21 18:00（GMT+8）",
-   "music": "Retro（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」",
+   "status": "公開（2026-12-21 18:00 台北）",
+   "music": "Retro：12/21 送出的沒存上（12/22 05:55 編輯器音軌空白）；12/22 05:57 重新加 Retro 並確認變更，處理中",
    "tags": [
     "房貸試算",
     "月薪買房",
@@ -341,7 +377,7 @@
    "views_24h": null,
    "views_7d": null,
    "bg": "B",
-   "music_check": "待 22:00 重開編輯器確認歌名",
+   "music_check": "待下一趟重開編輯器看波形",
    "check7": {
     "ok": [
      1,
@@ -367,7 +403,7 @@
    "line": "③空屋與囤房政策",
    "topic": "財政部 114 年度：59.9 萬人持有非自住其他住家用房屋，2 戶以下 558,005 人（93%），10 戶以上 1,043 人（0.17%）",
    "title": "全台 59.9 萬人有空屋，都是囤房大戶嗎？93% 只多 1–2 間",
-   "status": "排程 2026-12-21 21:00（GMT+8）",
+   "status": "公開（2026-12-21 21:00 台北）",
    "music": "Sugar Zone（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」",
    "tags": [
     "囤房稅",
@@ -379,7 +415,7 @@
    "views_24h": null,
    "views_7d": null,
    "bg": "B",
-   "music_check": "待 22:00 重開編輯器確認歌名",
+   "music_check": "12/22 05:58 編輯器音軌有波形＝音樂已在；公開頁未顯示歌名",
    "check7": {
     "ok": [
      1,
@@ -670,12 +706,12 @@
   "w5J5kGzNNVE（12/21 12:10 編輯器音軌有波形、原檔無聲＝音樂已在；歌名列未顯示）",
   "b9pBZ_gsP2s（有音軌、歌名未顯示）",
   "ga9E2vP9xTA（有音軌、歌名未顯示）",
-  "DC4W31Pff1E、-58uPb_j7B8、dSbrBxXAGMw 待 22:00 驗收"
+  "-58uPb_j7B8（12/22 05:57 重加 Retro，處理中，下一趟驗收）"
  ],
  "queue": [
-  "22:00：確認 -58uPb_j7B8（18:00）、dSbrBxXAGMw（21:00）已公開；重開編輯器驗收 DC4W31Pff1E／-58uPb_j7B8／dSbrBxXAGMw 音樂歌名",
+  "驗收 -58uPb_j7B8 音樂（12/22 05:57 重加 Retro）",
+  "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html（12/22 05:5x 配額已滿，再送）",
   "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html",
-  "IndexNow：salary-mortgage.html、index.html、track.html（12:00 未送則補）",
   "回覆 2 則留言（等使用者同意草稿）",
   "12/22（雙日）3 支 Shorts 都用 G 分屏",
   "12/23 12:30 後讀 b9pBZ_gsP2s；12/24 讀 w5J5kGzNNVE；12/24 22:00 讀 12/21 三支的 bgtest（含 slot 比較）",
@@ -733,6 +769,18 @@
     "改善：首頁試算加三分之一月薪與文章連結"
    ],
    "missing": "3 支新片音樂驗收；SEO 未辯論；第 7 點發片後互動未做"
+  },
+  "2026-12-21 22:00": {
+   "ran_at": "2026-12-22 05:50 台北（延後）",
+   "result": "18:00、21:00 兩支已公開；音樂 2 支確認、1 支重加",
+   "done": [
+    "互動：新留言 1 則（@Apple-Ive）；薪資地圖 0 筆",
+    "-58uPb_j7B8 18:00、dSbrBxXAGMw 21:00 已公開",
+    "音樂：DC4W31Pff1E、dSbrBxXAGMw 有波形；-58uPb_j7B8 沒存上已重加 Retro",
+    "IndexNow（Bing）送 salary-mortgage、taipei-empty-homes",
+    "數字：YT 28 天 6,338、訂閱 3、12/21 三支各約 1,200；造訪 12/21 11"
+   ],
+   "missing": "Search Console 索引配額滿；-58uPb_j7B8 音樂待驗收"
   }
  },
  "log": [
@@ -786,6 +834,16 @@
     "Chrome 原本所在頻道不明，已切到 Home Go，未切回"
    ],
    "fix": "B 背景台中 1,763、台北 10 小時 1,421（看完 100%）：延續 B＋減法大數字；今天第一次一天 3 條線、3 個時段，72 小時後比 slot"
+  },
+  {
+   "d": "2026-12-22 05:50",
+   "done": "見 run 2026-12-21 22:00",
+   "stuck": [
+    "內建瀏覽器 Studio 是別的頻道、channel_switcher 空白；改 Chrome，第一次點到 Voice Beast，改用 JS 點頻道項目才切到 Home Go（未切回）",
+    "Search Console 索引要求配額滿",
+    "-58uPb_j7B8 排程片送出的音樂沒存上"
+   ],
+   "fix": "排程中（未公開）的影片加音樂可能不會生效，之後在公開後再加或下一趟一定看波形"
   }
  ],
  "bgtest": [
@@ -859,5 +917,19 @@
    "what": "首頁月薪試算結果加一句「要只占三分之一，月薪約 X 元」＋連到新文章 salary-mortgage.html",
    "why": "YT 48 小時 3,792 觀看但網站當天才 5 人；專案終點是 1,000 人用過試算，讓試算結果多一個想分享的數字並導到可多參數試算的文章"
   }
- ]
+ ],
+ "salary": {
+  "2026-12-22 05:50": {
+   "asof": "2026-12-22 05:50 台北（12/21 22:00 趟延後執行）",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-21T21:50:01Z",
+   "new": 0
+  }
+ }
 }
