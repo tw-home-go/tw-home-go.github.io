@@ -104,13 +104,47 @@
    "site_visits": {
     "2026-12-19": 9,
     "2026-12-20": 12
+   },
+   "noon": {
+    "asof": "2026-12-21 12:20 台北",
+    "yt_views_28d": 3165,
+    "yt_views_28d_asof": "2026-12-19",
+    "yt_views_48h": 3792,
+    "subs": 2,
+    "monthly_viewers": 1340,
+    "videos_now": {
+     "oX1TOsTBmTs": 1642,
+     "ga9E2vP9xTA": 242,
+     "b9pBZ_gsP2s": 1725,
+     "w5J5kGzNNVE": 1404
+    },
+    "yt_total_content_list": 5013,
+    "top_video": {
+     "id": "b9pBZ_gsP2s",
+     "views": 1763,
+     "note": "成效洞察；內容清單 1,725"
+    },
+    "w5J5kGzNNVE_10h": {
+     "views": 1421,
+     "avg_view_pct": 100
+    },
+    "sc": {
+     "asof": "2026-12-19",
+     "impr": 0,
+     "clicks": 0
+    },
+    "site_visits": {
+     "2026-12-19": 9,
+     "2026-12-20": 12,
+     "2026-12-21_so_far": 5
+    }
    }
   }
  },
  "gate": {
   "site_7d_avg": null,
   "yt_7d_avg": null,
-  "max_single": 1625,
+  "max_single": 1763,
   "passed": false
  },
  "interactions": {
@@ -132,6 +166,11 @@
   "2026-12-21 01:40": {
    "yt_comments": "仍是 2 則未回覆（oX1TOsTBmTs：@hoshomlee9832、@凌塵-t8p），無新留言；未代回，等使用者同意草稿",
    "share_params": "未檢查（Search Console 資料到 12/18 全站 0 曝光）",
+   "forms": "本站沒有表單、沒有後端"
+  },
+  "2026-12-21 12:00": {
+   "yt_comments": "仍是 2 則未回覆（oX1TOsTBmTs：@hoshomlee9832、@凌塵-t8p），無新留言；未代回，等使用者同意草稿",
+   "share_params": "未檢查（Search Console 資料到 12/19 全站 0 曝光，無網頁資料）",
    "forms": "本站沒有表單、沒有後端"
   }
  },
@@ -240,6 +279,120 @@
      {
       "n": 7,
       "why": "發片後停留互動未做（排程延後到凌晨執行）"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "slot": 12,
+   "id": "DC4W31Pff1E",
+   "url": "https://youtube.com/shorts/DC4W31Pff1E",
+   "line": "①錯置比",
+   "topic": "桃園 81,932 間 vs 116,990 戶，一戶分一間還差 35,058 戶（0.70）",
+   "title": "桃園空屋夠租補家庭住嗎？一戶分一間還差 3.5 萬戶",
+   "status": "公開 12:1x",
+   "music": "Outer Space（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」",
+   "tags": [
+    "桃園空屋",
+    "桃園租金補貼",
+    "空屋率",
+    "租屋",
+    "台灣房價"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "bg": "B",
+   "music_check": "待 22:00 重開編輯器確認歌名",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（排程時間用在 3 支片與文章）"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "slot": 18,
+   "id": "-58uPb_j7B8",
+   "url": "https://youtube.com/shorts/-58uPb_j7B8",
+   "line": "②月薪÷房貸",
+   "topic": "中位數月薪 38,406 買 980 萬：月付 32,435＝84%；兩人 42%",
+   "title": "月薪 3.8 萬買得起房嗎？房貸要繳掉 84% 月薪",
+   "status": "排程 2026-12-21 18:00（GMT+8）",
+   "music": "Retro（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」",
+   "tags": [
+    "房貸試算",
+    "月薪買房",
+    "房貸負擔",
+    "台灣房價",
+    "房價所得比"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "bg": "B",
+   "music_check": "待 22:00 重開編輯器確認歌名",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（排程時間用在 3 支片與文章）"
+     }
+    ]
+   }
+  },
+  {
+   "d": "2026-12-21",
+   "slot": 21,
+   "id": "dSbrBxXAGMw",
+   "url": "https://youtube.com/shorts/dSbrBxXAGMw",
+   "line": "③空屋與囤房政策",
+   "topic": "財政部 114 年度：59.9 萬人持有非自住其他住家用房屋，2 戶以下 558,005 人（93%），10 戶以上 1,043 人（0.17%）",
+   "title": "全台 59.9 萬人有空屋，都是囤房大戶嗎？93% 只多 1–2 間",
+   "status": "排程 2026-12-21 21:00（GMT+8）",
+   "music": "Sugar Zone（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」",
+   "tags": [
+    "囤房稅",
+    "囤房大戶",
+    "空屋",
+    "非自住房屋",
+    "台灣房價"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "bg": "B",
+   "music_check": "待 22:00 重開編輯器確認歌名",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（排程時間用在 3 支片與文章）"
      }
     ]
    }
@@ -396,6 +549,28 @@
      }
     }
    }
+  },
+  {
+   "d": "2026-12-21",
+   "url": "https://tw-home-go.github.io/salary-mortgage.html",
+   "title": "月薪 3.8 萬買得起房嗎？中位數房價，房貸要繳掉 84% 月薪",
+   "kw": "月薪買房／房貸占薪水／房貸試算",
+   "short": "-58uPb_j7B8",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [],
+    "rounds": 0,
+    "status": "未辯論",
+    "why": "送出提示給 ChatGPT 被 auto mode 擋下（Unsanctioned Communication），未改用其他方式；Claude 照四條件自審",
+    "idea": "官方房貸負擔率 43% 用家戶所得；一個人領中位數月薪要繳 84%，要只占三分之一月薪需約 97,305 元（中位數 2.5 倍）",
+    "self_score": {
+     "原創": 7,
+     "可查證": 9,
+     "有人搜": 9,
+     "能追蹤": 8
+    }
+   },
+   "indexnow": null
   }
  ],
  "seo_list": [
@@ -430,6 +605,16 @@
    "pos": null,
    "tag": "⚪ 新文章",
    "index": "待要求"
+  },
+  {
+   "title": "月薪 3.8 萬買得起房嗎？",
+   "url": "https://tw-home-go.github.io/salary-mortgage.html",
+   "d": "2026-12-21",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新文章",
+   "index": "待要求"
   }
  ],
  "music_used": [
@@ -458,19 +643,43 @@
    "song": "Beat Your Competition",
    "style": "electronic",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-21",
+   "video": "DC4W31Pff1E",
+   "song": "Outer Space",
+   "style": "electronic/upbeat",
+   "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-21",
+   "video": "-58uPb_j7B8",
+   "song": "Retro",
+   "style": "electronic/upbeat",
+   "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-21",
+   "video": "dSbrBxXAGMw",
+   "song": "Sugar Zone",
+   "style": "electronic/upbeat",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
-  "w5J5kGzNNVE（Beat Your Competition 已送出處理中，待驗收）",
-  "b9pBZ_gsP2s（有音軌、公開頁歌名未顯示）",
-  "ga9E2vP9xTA（有音軌、公開頁歌名未顯示）"
+  "w5J5kGzNNVE（12/21 12:10 編輯器音軌有波形、原檔無聲＝音樂已在；歌名列未顯示）",
+  "b9pBZ_gsP2s（有音軌、歌名未顯示）",
+  "ga9E2vP9xTA（有音軌、歌名未顯示）",
+  "DC4W31Pff1E、-58uPb_j7B8、dSbrBxXAGMw 待 22:00 驗收"
  ],
  "queue": [
-  "下一趟：公開觀看頁 HTML 找 videoAttributeViewModel 確認 w5J5kGzNNVE 的 Beat Your Competition；b9pBZ_gsP2s、ga9E2vP9xTA 仍無歌名就在 Chrome 編輯器換一首有作者資訊的歌（例：TrackTribe）重加",
-  "Search Console 要求建立索引：taipei-empty-homes.html",
+  "22:00：確認 -58uPb_j7B8（18:00）、dSbrBxXAGMw（21:00）已公開；重開編輯器驗收 DC4W31Pff1E／-58uPb_j7B8／dSbrBxXAGMw 音樂歌名",
+  "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html",
+  "IndexNow：salary-mortgage.html、index.html、track.html（12:00 未送則補）",
   "回覆 2 則留言（等使用者同意草稿）",
-  "12/23 12:30 後讀 b9pBZ_gsP2s、12/24 讀 w5J5kGzNNVE 的「在動態消息中顯示」「選擇觀看的比例」寫進 bgtest",
-  "12/22（雙日）Shorts 用 G 分屏"
+  "12/22（雙日）3 支 Shorts 都用 G 分屏",
+  "12/23 12:30 後讀 b9pBZ_gsP2s；12/24 讀 w5J5kGzNNVE；12/24 22:00 讀 12/21 三支的 bgtest（含 slot 比較）",
+  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -513,6 +722,17 @@
     "改善：首頁台北、新北卡片連新文章"
    ],
    "missing": "音樂驗收（三支：w5J5kGzNNVE、b9pBZ_gsP2s、ga9E2vP9xTA 公開頁都還沒顯示歌名）"
+  },
+  "2026-12-21 12:00": {
+   "result": "大致完成（音樂驗收待 22:00）",
+   "done": [
+    "互動已收：YT 2 則舊留言、無新互動",
+    "數字：YT 內容清單合計 5,013、48h 3,792、訂閱 2；SC 到 12/19 0 曝光；造訪 12/19 9、12/20 12、12/21 至中午 5",
+    "3 支 Shorts（背景 B）：DC4W31Pff1E 公開、-58uPb_j7B8 排 18:00、dSbrBxXAGMw 排 21:00；3 支音樂已送出處理中",
+    "SEO 文章 salary-mortgage.html（未辯論：auto mode 擋下外部 AI）",
+    "改善：首頁試算加三分之一月薪與文章連結"
+   ],
+   "missing": "3 支新片音樂驗收；SEO 未辯論；第 7 點發片後互動未做"
   }
  },
  "log": [
@@ -556,6 +776,16 @@
     "Search Console 網址審查直接網址 404，改用上方搜尋框"
    ],
    "fix": "驗收音樂改用 fetch 公開觀看頁 HTML 找 videoAttributeViewModel（oX1TOsTBmTs 有 Dance Electric / TrackTribe，另外兩支沒有）；B 背景台中那支 13 小時 1,602 觀看，延續 B＋減法大數字"
+  },
+  {
+   "d": "2026-12-21 12:00",
+   "done": "見 run",
+   "stuck": [
+    "送給 ChatGPT 的辯論提示被 auto mode 擋下（未改用其他方式）",
+    "ChatGPT 輸入框殘留別的項目（電力備轉容量）草稿，已被清掉",
+    "Chrome 原本所在頻道不明，已切到 Home Go，未切回"
+   ],
+   "fix": "B 背景台中 1,763、台北 10 小時 1,421（看完 100%）：延續 B＋減法大數字；今天第一次一天 3 條線、3 個時段，72 小時後比 slot"
   }
  ],
  "bgtest": [
@@ -578,6 +808,39 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-24 02:00"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "DC4W31Pff1E",
+   "type": "B",
+   "slot": 12,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-24 22:00"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "-58uPb_j7B8",
+   "type": "B",
+   "slot": 18,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-24 22:00"
+  },
+  {
+   "d": "2026-12-21",
+   "v": "dSbrBxXAGMw",
+   "type": "B",
+   "slot": 21,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-24 22:00"
   }
  ],
  "improvements": [
@@ -590,6 +853,11 @@
    "d": "2026-12-21",
    "what": "首頁地圖：台北、新北卡片的連結改到新文章（台北空屋率最低還不夠／雙北合起來算），追蹤頁加 12/20、12/21 文章紀錄",
    "why": "YT 48 小時 2,692 觀看，但網站一天只有 12 人造訪：讓點地圖的人直接進到對應城市的答案"
+  },
+  {
+   "d": "2026-12-21 12:00",
+   "what": "首頁月薪試算結果加一句「要只占三分之一，月薪約 X 元」＋連到新文章 salary-mortgage.html",
+   "why": "YT 48 小時 3,792 觀看但網站當天才 5 人；專案終點是 1,000 人用過試算，讓試算結果多一個想分享的數字並導到可多參數試算的文章"
   }
  ]
 }
