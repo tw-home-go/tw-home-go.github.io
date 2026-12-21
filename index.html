@@ -59,8 +59,24 @@ h1{font-family:"Noto Sans TC","Noto Sans CJK TC",sans-serif;font-weight:900;font
 .bar{height:10px;border-radius:9px;background:#ffffff14;overflow:hidden;position:relative}
 .bar i{position:absolute;inset:0 auto 0 0;background:var(--rc,var(--hot));border-radius:9px;transition:width .4s}
 .bar u{position:absolute;top:-3px;bottom:-3px;left:33%;width:2px;background:#fff8}
-.sub{font-size:13px;color:var(--muted);font-weight:700}.sub b{color:var(--fg)}
-.share{justify-self:start;grid-column:1/-1;border:0;border-radius:999px;min-height:44px;padding:0 18px;font:900 14px "Noto Sans TC",sans-serif;background:var(--ac);color:#111;cursor:pointer}
+.sub{font-size:13px;color:var(--muted);font-weight:700}.sub b{color:var(--fg)}.sub a{display:inline-flex;align-items:center;min-height:28px;vertical-align:middle}
+.acts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.who{grid-column:1/-1;display:flex;gap:6px}
+.who select{flex:1;min-width:0;min-height:40px;background:#0a0a0d;border:1.5px solid #ffffff2a;border-radius:10px;color:var(--fg);font:800 13px "Noto Sans TC",sans-serif;padding:0 6px}
+.who select:focus{outline:none;border-color:var(--ac)}
+.wl{font-size:13px;color:var(--muted);font-weight:700}.wl b{color:var(--fg)}.wl em{font-style:normal;font-weight:900;color:var(--ac)}
+.join{border:1.5px solid var(--ac);background:transparent;color:var(--ac);border-radius:999px;min-height:44px;padding:0 16px;font:900 14px "Noto Sans TC",sans-serif;cursor:pointer}
+.join:hover{background:#f2c14e22}
+.bh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.mtabs{display:flex;background:#0a0a0d;border-radius:999px;padding:3px;flex:none}
+.mtabs button{border:0;background:transparent;color:var(--muted);font:900 13px "Noto Sans TC",sans-serif;border-radius:999px;min-height:34px;padding:0 12px;cursor:pointer}
+.mtabs button.on{background:var(--ac);color:#111}
+.card form{display:flex;flex-direction:column;gap:6px}
+.card select{min-height:38px;background:#0a0a0d;border:1.5px solid #ffffff2a;border-radius:10px;color:var(--fg);font:800 13px "Noto Sans TC",sans-serif;padding:0 6px}
+.card .btns{display:flex;gap:6px}.card .btns button{flex:1;min-height:38px;border-radius:999px;font:900 13px "Noto Sans TC",sans-serif;cursor:pointer;border:1.5px solid var(--ac)}
+.card .btns .go{background:var(--ac);color:#111}.card .btns .no{background:transparent;color:var(--ac)}
+.card .hp{position:absolute;left:-9999px}
+.share{justify-self:start;border:0;border-radius:999px;min-height:44px;padding:0 18px;font:900 14px "Noto Sans TC",sans-serif;background:var(--ac);color:#111;cursor:pointer}
 .board{position:relative;min-height:0;border-radius:28px;background:linear-gradient(160deg,#ffffff0a,#ffffff02);border:1px solid #ffffff14;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr);padding:14px 16px 16px;isolation:isolate}
 .board h2{font-size:15px;font-weight:900;color:var(--fg)}
 .board h2 span{color:var(--muted);font-weight:700;font-size:12px;display:block;margin-top:2px}
@@ -97,7 +113,7 @@ h1{font-size:min(11vw,5.6svh)}.tag{font-size:12px;margin-top:0}
 .calc{order:3;padding:8px 10px;gap:4px 10px;border-radius:16px}
 .calc h2{font-size:12px}.calc h2 small{display:none}
 .ins{gap:4px}.ins label{font-size:11px;gap:4px}.ins input{width:92px;min-height:38px;font-size:16px}
-.pct{font-size:min(12vw,6svh)}.sub{font-size:11px}.share{min-height:38px;font-size:12px;padding:0 12px;grid-column:auto;grid-row:auto}
+.pct{font-size:min(12vw,6svh)}.sub{font-size:11px}.share,.join{min-height:36px;font-size:12px;padding:0 12px}.who select{min-height:34px;font-size:12px;padding:0 3px}.wl{font-size:11px}.acts{gap:6px}.mtabs button{min-height:30px;font-size:11px;padding:0 9px}
 .board{padding:8px 10px 10px;border-radius:18px}.board h2{font-size:12px}.board h2 span{display:none}.legend i{font-size:10px;padding:2px 6px}
 .card{width:50%;padding:8px 10px;gap:3px;border-radius:14px;left:2px;bottom:2px}.card .t b{font-size:15px}.card .t em{font-size:26px}.card .row b{font-size:13px}.card .row span{font-size:9px}.card p{display:none}
 footer{display:none}}
@@ -109,10 +125,11 @@ main{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:10px;padding:0 1
 .nums{gap:6px}.num{padding:4px 8px;border-radius:12px}.num b{font-size:min(3.6vw,8svh)}.num span{font-size:10px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .calc{padding:6px 10px;gap:2px 10px;border-radius:14px}.calc h2{font-size:11px}.calc h2 small{display:none}
 .ins{gap:3px}.ins label{font-size:10px}.ins input{width:86px;min-height:34px;font-size:15px}
-.pct{font-size:min(6vw,12svh)}.sub{font-size:10px}.bar{height:6px}.share{min-height:32px;font-size:11px;padding:0 10px}
+.pct{font-size:min(6vw,12svh)}.sub{font-size:10px}.bar{height:6px}.share,.join{min-height:32px;font-size:11px;padding:0 10px}.who select{min-height:30px;font-size:11px}.wl{font-size:10px}.mtabs button{min-height:28px;font-size:10px;padding:0 8px}
 .board{padding:6px 8px 8px;border-radius:16px}.board h2{font-size:11px}.board h2 span{display:none}.legend i{font-size:9px;padding:2px 5px}
 .card{width:52%;padding:6px 8px;gap:2px;border-radius:12px;left:2px;bottom:2px}.card .t b{font-size:13px}.card .t em{font-size:22px}.card .row b{font-size:12px}.card .row span{font-size:9px}.card p{display:none}
 footer{display:none}}
+@media (max-height:340px) and (orientation:landscape){.nums{display:none}.calc h2{display:none}}
 </style>
 </head>
 <body>
@@ -136,12 +153,14 @@ footer{display:none}}
         <div class="bar"><i id="barI"></i><u title="建議上限 33%"></u></div>
         <div class="sub" id="subT"></div>
       </div>
-      <button class="share" id="share">分享我的結果</button>
+      <div class="who"><select id="wc" aria-label="工作縣市"></select><select id="wi" aria-label="行業"></select><select id="wb" aria-label="年終幾個月"></select></div>
+      <div class="wl" id="wl" style="grid-column:1/-1" aria-live="polite"></div>
+      <div class="acts"><button class="share" id="share">分享我的結果</button><button class="join" id="join">匿名加入薪資地圖</button></div>
     </div>
   </section>
   <section class="board" aria-label="22 縣市空屋與租補對照地圖">
-    <h2 id="mapTitle"></h2>
-    <div class="mapwrap"><div class="legend"><i style="background:#ff5a5f">不夠 &lt;0.9</i><i style="background:#f2c14e">差不多</i><i style="background:#9b6bff">偏多 &gt;1.2</i></div><svg id="tw" preserveAspectRatio="xMidYMid meet" role="img" aria-label="台灣縣市地圖"></svg>
+    <div class="bh"><h2 id="mapTitle"></h2><div class="mtabs" role="tablist"><button data-m="e" class="on" role="tab">空屋÷租補</button><button data-m="w" role="tab">年薪</button></div></div>
+    <div class="mapwrap"><div class="legend" id="legend"></div><svg id="tw" preserveAspectRatio="xMidYMid meet" role="img" aria-label="台灣縣市地圖"></svg>
       <div class="card" id="card" aria-live="polite"></div></div>
   </section>
 </main>
@@ -157,25 +176,33 @@ const cols=['#9b6bff','#f2c14e','#ff5a5f'];
 $('nums').innerHTML=S.numbers.map((n,i)=>'<div class="num" style="--c:'+cols[i]+'"><b data-v="'+n.value+'">0<small>'+esc(n.unit)+'</small></b><span>'+esc(n.label)+'</span></div>').join('');
 document.querySelectorAll('.num b').forEach(b=>{const v=+b.dataset.v,d=String(v).includes('.')?1:0,u=b.querySelector('small').outerHTML,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1000);b.innerHTML=(v*(1-Math.pow(1-k,3))).toFixed(d)+u;if(k<1)requestAnimationFrame(f)})(t0)});
 // 地圖
-$('mapTitle').innerHTML=esc(S.map.title)+'<span>低用電住宅 ÷ 租金補貼核定戶數，點縣市看數字</span>';
+const W=S.wage,API=S.wageApi&&S.wageApi.indexOf('http')===0?S.wageApi:'';let mode='e',crowd=null,cur='台中市';
 const it={};S.map.items.forEach(x=>it[x.id]=x);
 function col(r){if(r<0.9){const k=Math.max(0,Math.min(1,(0.9-r)/0.45));return mix('#ff9a8d','#ff3b45',k)}if(r<1.2)return '#f2c14e';const k=Math.max(0,Math.min(1,(r-1.2)/1.6));return mix('#b997ff','#7a45ff',k)}
+function wcol(v){if(v==null)return '#3a3846';if(v<52)return mix('#ff9a8d','#ff3b45',Math.min(1,(52-v)/4));if(v<60)return mix('#f7d77e','#f2c14e',(v-52)/8);return mix('#b997ff','#6a35ff',Math.min(1,(v-60)/34))}
 function mix(a,b,k){const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)),A=p(a),B=p(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*k)).join(',')+')'}
+const wm=n=>W.county[n]?W.county[n][0]:null;
 const svg=$('tw');svg.setAttribute('viewBox','0 0 '+M.w+' '+M.h);
-let h='<rect class="inset" x="2" y="8" width="58" height="72" rx="6"/><text class="il" x="31" y="92">連江 '+it['連江縣'].ratio+'</text><rect class="inset" x="2" y="98" width="58" height="60" rx="6"/><text class="il" x="31" y="170">金門 '+it['金門縣'].ratio+'</text><path class="hit" d="M2 8h58v88H2z" data-n="連江縣"/><path class="hit" d="M2 98h58v76H2z" data-n="金門縣"/>';
-let hits='';h=h.replace(/<path class="hit"[^>]*\/>/g,m=>{hits+=m;return ''});
-for(const n in M.paths){const x=it[n];h+='<path d="'+M.paths[n]+'" data-n="'+esc(n)+'" fill="'+col(x.ratio)+'"><title>'+esc(n)+' '+x.ratio+'</title></path>'}
 const big=['台中市','台北市','桃園市','新北市','台南市','高雄市','彰化縣','屏東縣','花蓮縣','台東縣','宜蘭縣','南投縣','雲林縣','嘉義縣','苗栗縣','新竹縣'];
-h+=hits;
-big.forEach(n=>{const c=M.cen[n],x=it[n];if(!c)return;let [cx,cy]=c;if(n==='新北市'){cx+=14;cy+=14}if(n==='台北市'){cx-=2;cy-=2}h+='<text x="'+cx+'" y="'+cy+'">'+esc(n.slice(0,2))+' '+x.ratio+'</text>'});
-svg.innerHTML=h;
+function draw(){const val=n=>mode==='e'?it[n].ratio:(wm(n)==null?'—':wm(n));
+  let h='<rect class="inset" x="2" y="8" width="58" height="72" rx="6"/><text class="il" x="31" y="92">連江 '+val('連江縣')+'</text><rect class="inset" x="2" y="98" width="58" height="60" rx="6"/><text class="il" x="31" y="170">金門 '+val('金門縣')+'</text>';
+  for(const n in M.paths){const x=it[n];h+='<path d="'+M.paths[n]+'" data-n="'+esc(n)+'" fill="'+(mode==='e'?col(x.ratio):wcol(wm(n)))+'"><title>'+esc(n)+' '+val(n)+'</title></path>'}
+  h+='<path class="hit" d="M2 8h58v88H2z" data-n="連江縣"/><path class="hit" d="M2 98h58v76H2z" data-n="金門縣"/>';
+  big.forEach(n=>{const c=M.cen[n];if(!c)return;let [cx,cy]=c;if(n==='新北市'){cx+=14;cy+=14}if(n==='台北市'){cx-=2;cy-=2}h+='<text x="'+cx+'" y="'+cy+'">'+esc(n.slice(0,2))+' '+val(n)+'</text>'});
+  svg.innerHTML=h;
+  $('mapTitle').innerHTML=mode==='e'?esc(S.map.title)+'<span>低用電住宅 ÷ 租金補貼核定戶數，點縣市看數字</span>':'22 縣市年薪中位數（萬元）<span>主計總處 114 年・依工作地點・點縣市和自己比</span>';
+  $('legend').innerHTML=mode==='e'?'<i style="background:#ff5a5f">不夠 &lt;0.9</i><i style="background:#f2c14e">差不多</i><i style="background:#9b6bff">偏多 &gt;1.2</i>':'<i style="background:#ff5a5f">&lt;52 萬</i><i style="background:#f2c14e">52–60</i><i style="background:#9b6bff">&gt;60 萬</i>';
+  show(cur)}
 const ART={'台中市':['taichung-empty-homes.html','台中為什麼不夠 →'],'台北市':['taipei-empty-homes.html','台北空屋率最低還不夠 →'],'新北市':['taipei-empty-homes.html','雙北合起來算 →']};
-const word={'緊':'空屋全部拿出來也不夠','平':'空屋和租補家庭差不多','鬆':'空屋比租補家庭多'};
-function show(n){const x=it[n];if(!x)return;svg.querySelectorAll('path').forEach(p=>p.classList.toggle('on',p.dataset.n===n));
-  const c=col(x.ratio);$('card').style.setProperty('--cc',c);
-  $('card').innerHTML='<div class="t"><b>'+esc(n)+'</b><em>'+x.ratio+'</em></div><div class="row"><div><b>'+fmt(x.empty)+'</b><span>低用電住宅</span></div><div><b>'+fmt(x.sub)+'</b><span>領租補家庭</span></div></div><p>'+(x.sub>x.empty?'一戶分一間，還差 '+fmt(x.sub-x.empty)+' 戶':'一戶分一間，還多 '+fmt(x.empty-x.sub)+' 間')+'</p><a href="'+(ART[n]?ART[n][0]:'track.html#'+x.link)+'">'+(ART[n]?ART[n][1]:'看同類縣市 →')+'</a>'}
+function show(n){const x=it[n];if(!x)return;cur=n;svg.querySelectorAll('path').forEach(p=>p.classList.toggle('on',p.dataset.n===n));
+  if(mode==='e'){const c=col(x.ratio);$('card').style.setProperty('--cc',c);
+  $('card').innerHTML='<div class="t"><b>'+esc(n)+'</b><em>'+x.ratio+'</em></div><div class="row"><div><b>'+fmt(x.empty)+'</b><span>低用電住宅</span></div><div><b>'+fmt(x.sub)+'</b><span>領租補家庭</span></div></div><p>'+(x.sub>x.empty?'一戶分一間，還差 '+fmt(x.sub-x.empty)+' 戶':'一戶分一間，還多 '+fmt(x.empty-x.sub)+' 間')+'</p><a href="'+(ART[n]?ART[n][0]:'track.html#'+x.link)+'">'+(ART[n]?ART[n][1]:'看同類縣市 →')+'</a>';return}
+  const m=W.county[n],cw=crowd&&crowd.work&&crowd.work[n],y=yearly();$('card').style.setProperty('--cc',wcol(m?m[0]:null));
+  const cr=cw&&cw.med!=null?'<b>'+cw.med+'</b><span>網友中位數（'+cw.n+' 筆）</span>':'<b>'+(cw?cw.n:0)+'/'+(crowd?crowd.min:10)+'</b><span>網友匿名筆數</span>';
+  $('card').innerHTML='<div class="t"><b>'+esc(n)+'</b><em>'+(m?m[0]:'—')+'</em></div><div class="row"><div><b>'+(m?m[1]:'—')+'</b><span>平均數（萬）</span></div><div>'+cr+'</div></div><p>'+(m?'你年薪約 '+y+' 萬，'+(y>=m[0]?'高於':'低於')+'當地中位數 '+Math.abs(Math.round((y-m[0])*10)/10)+' 萬':'主計總處沒有單獨公布這裡的數字')+'</p><a href="track.html#p2-3">怎麼算 →</a>'}
 svg.addEventListener('click',e=>{const p=e.target.closest('path');if(p)show(p.dataset.n)});
-show('台中市');
+document.querySelectorAll('.mtabs button').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.m;document.querySelectorAll('.mtabs button').forEach(x=>x.classList.toggle('on',x===b));draw()}));
+
 // 試算
 const C=S.calc,q=new URLSearchParams(location.search);
 $('sal').value=+q.get('s')||C.salary;$('price').value=+q.get('p')||C.price;
@@ -185,6 +212,38 @@ function calc(){const s=Math.max(1,+$('sal').value||0),pr=Math.max(1,+$('price')
   $('pct').innerHTML=Math.round(pct)+'<small>%</small>';$('barI').style.width=Math.min(100,pct)+'%';
   $('subT').innerHTML='月付 <b>'+fmt(m)+'</b> 元・頭期款要 <b>'+Math.round(dp)+'</b> 個月薪・要只占三分之一，月薪約 <b>'+fmt(m*3)+'</b> 元 <a href="salary-mortgage.html" style="color:var(--ac)">怎麼算 →</a>';return{s:s,p:pr/1e4,pct:Math.round(pct)}}
 ['sal','price'].forEach(id=>$(id).addEventListener('input',calc));calc();
+// 薪資對照
+const CTY=S.map.items.map(x=>x.id),IND=Object.keys(W.ind).concat(['公部門','其他']),BON=[0,1,1.5,2,3,4,6];
+const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+$('wc').innerHTML=CTY.map(c=>'<option>'+esc(c)+'</option>').join('');$('wc').value=ls('hg-wc')||'台中市';
+$('wi').innerHTML=IND.map(c=>'<option>'+esc(c)+'</option>').join('');$('wi').value=ls('hg-wi')||'製造業';
+$('wb').innerHTML=BON.map(b=>'<option value="'+b+'">年終 '+b+' 個月</option>').join('');$('wb').value=ls('hg-wb')||'1.5';
+function yearly(){return Math.round((+$('sal').value||0)*(12+(+$('wb').value||0))/1e3)/10}
+function pr(y){const P=W.pct;if(y<P[0][1])return '不到 10';if(y>=P[P.length-1][1])return '超過 90';for(let i=1;i<P.length;i++){if(y<P[i][1]){const [a,va]=P[i-1],[b,vb]=P[i];return Math.round(a+(b-a)*(y-va)/(vb-va))}}}
+function wage(){const y=yearly(),c=$('wc').value,i=$('wi').value,m=W.county[c],im=W.ind[i];ls('hg-wc',c);ls('hg-wi',i);ls('hg-wb',$('wb').value);
+  $('wl').innerHTML='年薪約 <b>'+y+'</b> 萬・全台贏過 <em>'+pr(y)+'%</em>'+(m?'・'+esc(c.slice(0,2))+'中位數 <b>'+m[0]+'</b> 萬':'')+(im?'・'+esc(i.replace('業','').slice(0,5))+' <b>'+im+'</b> 萬':'');
+  if(mode==='w')show(cur)}
+['sal','wc','wi','wb'].forEach(id=>$(id).addEventListener(id==='sal'?'input':'change',wage));wage();
+if(API)fetch(API).then(r=>r.json()).then(j=>{if(j&&j.ok){crowd=j;if(mode==='w')show(cur)}}).catch(()=>{});
+// 匿名加入
+const yr=new Date().getFullYear(),sentK='hg-sent-'+yr;
+function dev(){let d=ls('hg-dev');if(!d){d=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>(b%36).toString(36)).join('');ls('hg-dev',d)}return d}
+const AGE=['未滿25歲','25-29歲','30-39歲','40-49歲','50-64歲','65歲以上'];
+$('join').addEventListener('click',()=>{
+  if(!API){$('card').innerHTML='<p>薪資地圖準備中，明天再來加入。</p>';return}
+  if(ls(sentK)){$('card').innerHTML='<div class="t"><b>你今年已加入</b><em>✓</em></div><p>每台裝置一年一次。切到「年薪」地圖看網友累積了多少。</p>';return}
+  $('card').style.setProperty('--cc','#f2c14e');
+  $('card').innerHTML='<form id="jf"><div class="t"><b>匿名加入</b><em>'+yearly()+'<small style="font-size:14px"> 萬</small></em></div><p>工作 '+esc($('wc').value)+'・'+esc($('wi').value)+'</p><select id="jl" aria-label="住的縣市">'+CTY.map(c=>'<option'+(c===$('wc').value?' selected':'')+'>'+esc(c)+'</option>').join('')+'</select><select id="ja" aria-label="年齡段">'+AGE.map(a=>'<option'+(a==='30-39歲'?' selected':'')+'>'+a+'</option>').join('')+'</select><input class="hp" id="jh" tabindex="-1" autocomplete="off" aria-hidden="true"><p>只收這 5 項，不收姓名或公司。同一格滿 10 筆才公開中位數。</p><div class="btns"><button type="button" class="no" id="jn">取消</button><button class="go">送出</button></div></form>';
+  $('jn').onclick=()=>show(cur);
+  $('jf').onsubmit=async ev=>{ev.preventDefault();const body={w:$('wc').value,l:$('jl').value,i:$('wi').value,a:$('ja').value,y:yearly(),d:dev(),hp:$('jh').value};
+    $('card').innerHTML='<p>送出中…</p>';
+    try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)}),j=await r.json();
+      if(j.ok){ls(sentK,'1');crowd=j;mode='w';document.querySelectorAll('.mtabs button').forEach(x=>x.classList.toggle('on',x.dataset.m==='w'));cur=body.w;draw();
+        $('card').insertAdjacentHTML('afterbegin','<p style="color:var(--ac)">已加入，你是第 '+j.n+' 位 ✓</p>')}
+      else{$('card').innerHTML='<p>'+({dup:'這台裝置今年已加入過。',cap:'今天人數已滿，明天再來。',field:'年薪要介於 20 萬到 2,000 萬。'}[j.err]||'暫時送不出去，稍後再試。')+'</p><a href="#" onclick="return false">　</a>'}}
+    catch(e){$('card').innerHTML='<p>暫時送不出去，稍後再試。</p>'}}});
+
+draw();
 $('share').addEventListener('click',async()=>{const r=calc(),u=location.origin+location.pathname+'?s='+r.s+'&p='+r.p,t='月薪 '+fmt(r.s)+' 元買 '+r.p+' 萬的房子，房貸吃掉 '+r.pct+'%。你的呢？';
   try{if(navigator.share){await navigator.share({title:'台灣住得起嗎',text:t,url:u});return}await navigator.clipboard.writeText(t+' '+u);$('share').textContent='已複製連結'}catch(e){}});
 })();
