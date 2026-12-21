@@ -22,7 +22,7 @@
 {"@type":"Question","name":"月薪中位數買中位數房子，房貸占多少？","acceptedAnswer":{"@type":"Answer","text":"以全國中位數房價 980 萬元、貸八成、利率 2.282%、324 期試算，每月約 32,435 元，占經常性薪資中位數 38,406 元的 84%。"}},
 {"@type":"Question","name":"低用電住宅就是空屋嗎？","acceptedAnswer":{"@type":"Answer","text":"不一定。內政部以 11、12 月平均每月用電 60 度以下的住宅推估，可能包含待售、待修或偶爾使用的房子。"}}]}]}
 </script>
-<script src="data.js"></script>
+<script src="data.js?v=1221"></script>
 <script src="map.js"></script>
 <style>
 :root{--bg:#0a0a0d;--panel:#16151b;--fg:#f6f2e8;--muted:#a9a4b6;--ac:#f2c14e;--ac2:#9b6bff;--hot:#ff5a5f}
@@ -176,7 +176,7 @@ const cols=['#9b6bff','#f2c14e','#ff5a5f'];
 $('nums').innerHTML=S.numbers.map((n,i)=>'<div class="num" style="--c:'+cols[i]+'"><b data-v="'+n.value+'">0<small>'+esc(n.unit)+'</small></b><span>'+esc(n.label)+'</span></div>').join('');
 document.querySelectorAll('.num b').forEach(b=>{const v=+b.dataset.v,d=String(v).includes('.')?1:0,u=b.querySelector('small').outerHTML,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1000);b.innerHTML=(v*(1-Math.pow(1-k,3))).toFixed(d)+u;if(k<1)requestAnimationFrame(f)})(t0)});
 // 地圖
-const W=S.wage,API=S.wageApi&&S.wageApi.indexOf('http')===0?S.wageApi:'';let mode='e',crowd=null,cur='台中市';
+const W=S.wage||{pct:[[10,37],[50,60.2],[90,143.9]],county:{},ind:{}},API=S.wageApi&&S.wageApi.indexOf('http')===0?S.wageApi:'';let mode='e',crowd=null,cur='台中市';
 const it={};S.map.items.forEach(x=>it[x.id]=x);
 function col(r){if(r<0.9){const k=Math.max(0,Math.min(1,(0.9-r)/0.45));return mix('#ff9a8d','#ff3b45',k)}if(r<1.2)return '#f2c14e';const k=Math.max(0,Math.min(1,(r-1.2)/1.6));return mix('#b997ff','#7a45ff',k)}
 function wcol(v){if(v==null)return '#3a3846';if(v<52)return mix('#ff9a8d','#ff3b45',Math.min(1,(52-v)/4));if(v<60)return mix('#f7d77e','#f2c14e',(v-52)/8);return mix('#b997ff','#6a35ff',Math.min(1,(v-60)/34))}
