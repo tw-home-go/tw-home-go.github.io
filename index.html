@@ -183,7 +183,7 @@ function calc(){const s=Math.max(1,+$('sal').value||0),pr=Math.max(1,+$('price')
   const m=L*r/(1-Math.pow(1+r,-n)),pct=m/s*100,dp=(pr-L)/s;
   const rc=pct<=33?'#9b6bff':pct<=50?'#f2c14e':'#ff5a5f';document.documentElement.style.setProperty('--rc',rc);
   $('pct').innerHTML=Math.round(pct)+'<small>%</small>';$('barI').style.width=Math.min(100,pct)+'%';
-  $('subT').innerHTML='月付 <b>'+fmt(m)+'</b> 元・頭期款要 <b>'+Math.round(dp)+'</b> 個月薪';return{s:s,p:pr/1e4,pct:Math.round(pct)}}
+  $('subT').innerHTML='月付 <b>'+fmt(m)+'</b> 元・頭期款要 <b>'+Math.round(dp)+'</b> 個月薪・要只占三分之一，月薪約 <b>'+fmt(m*3)+'</b> 元 <a href="salary-mortgage.html" style="color:var(--ac)">怎麼算 →</a>';return{s:s,p:pr/1e4,pct:Math.round(pct)}}
 ['sal','price'].forEach(id=>$(id).addEventListener('input',calc));calc();
 $('share').addEventListener('click',async()=>{const r=calc(),u=location.origin+location.pathname+'?s='+r.s+'&p='+r.p,t='月薪 '+fmt(r.s)+' 元買 '+r.p+' 萬的房子，房貸吃掉 '+r.pct+'%。你的呢？';
   try{if(navigator.share){await navigator.share({title:'台灣住得起嗎',text:t,url:u});return}await navigator.clipboard.writeText(t+' '+u);$('share').textContent='已複製連結'}catch(e){}});
