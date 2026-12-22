@@ -12,3 +12,10 @@
 - [隱私說明](https://tw-home-go.github.io/privacy.html)：試算只在瀏覽器計算，不收集個人資料。
 
 資料來源：內政部低度使用（用電）住宅統計（2025 下半年）、行政院租金補貼核定戶數（114 年）、主計總處薪資統計、財政部房屋稅統計。
+
+- [張原賓](https://tw-home-go.github.io/author.html): 台灣住得起嗎 Home Go的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+
+## Related sites (same editor)
+- [租屋供給地圖](https://fix-map.github.io/): 社宅、包租代管與修繕師傅
+- [台灣電夠嗎 Power Go](https://tw-power-go.github.io/): 台灣的電從哪來、夠不夠
+- [民代熱忱榜](https://rep-passion.github.io/): 找你的民代、追進度
