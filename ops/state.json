@@ -175,12 +175,41 @@
     "2026-12-21": 11,
     "2026-12-22_so_far": 4
    }
+  },
+  "2026-12-22 15:00": {
+   "asof": "2026-12-22 15:15 台北",
+   "videos_now": {
+    "oX1TOsTBmTs": 1643,
+    "ga9E2vP9xTA": 246,
+    "b9pBZ_gsP2s": 1927,
+    "w5J5kGzNNVE": 1552,
+    "DC4W31Pff1E": 1214,
+    "-58uPb_j7B8": 1246,
+    "dSbrBxXAGMw": 1305,
+    "FqVZoBlUTYQ": 248
+   },
+   "yt_total_content_list": 9381,
+   "top_video": {
+    "id": "b9pBZ_gsP2s",
+    "views": 1927
+   },
+   "sc": {
+    "asof": "2026-12-20",
+    "impr": 0,
+    "clicks": 0
+   },
+   "site_visits": {
+    "2026-12-19": 9,
+    "2026-12-20": 12,
+    "2026-12-21": 11,
+    "2026-12-22_so_far": 4
+   }
   }
  },
  "gate": {
   "site_7d_avg": null,
   "yt_7d_avg": null,
-  "max_single": 1913,
+  "max_single": 1927,
   "passed": false
  },
  "interactions": {
@@ -219,6 +248,12 @@
    "yt_comments": "Studio 未回覆篩選＝0 則（先前 3 則已由「YT 留言自動回覆」排程處理；-58uPb_j7B8 留言數 2、oX1TOsTBmTs 4 含回覆）",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-22 15:00": {
+   "yt_comments": "Studio 未回覆篩選＝0 則",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查（Search Console 資料到 12/20 全站 0 曝光，無網頁資料）",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -465,7 +500,7 @@
     "空屋率",
     "台灣房價"
    ],
-   "music": "Rain Fuse（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」；下一趟驗收",
+   "music": "Rain Fuse（YouTube 音樂庫）：12/22 15:1x 重開編輯器，音訊列有波形（原檔無聲），歌名列不顯示",
    "check7": {
     "ok": [
      1,
@@ -764,7 +799,7 @@
     }
    },
    "sources_checked": "主計總處新聞稿 PDF 第 1、3、5 頁親自看過（60.2／80.6、分位數、表 3 縣市）",
-   "indexnow": null
+   "indexnow": "2026-12-22 15:1x Bing 200"
   }
  ],
  "seo_list": [
@@ -895,9 +930,9 @@
   "w5J5kGzNNVE（12/21 12:10 編輯器音軌有波形、原檔無聲＝音樂已在；歌名列未顯示）",
   "b9pBZ_gsP2s（有音軌、歌名未顯示）",
   "ga9E2vP9xTA（有音軌、歌名未顯示）",
-  "FqVZoBlUTYQ（12/22 14:3x 加 Rain Fuse 處理中，待驗收）",
   "SMi3F2Sdkj8（排程中加 Tropic Fuse，18:00 公開後驗收）",
-  "c3sPLKDu-SI（排程中加 Somewhere Fuse，21:00 公開後驗收）"
+  "c3sPLKDu-SI（排程中加 Somewhere Fuse，21:00 公開後驗收）",
+  "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
   "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html（12/22 05:5x 配額已滿，再送）",
@@ -906,8 +941,7 @@
   "12/23 12:30 後讀 b9pBZ_gsP2s；12/24 讀 w5J5kGzNNVE；12/24 22:00 讀 12/21 三支的 bgtest（含 slot 比較）",
   "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）",
   "15:00／隔天 12:00：驗收 FqVZoBlUTYQ（Rain Fuse）；18:00、21:00 公開後驗收 SMi3F2Sdkj8、c3sPLKDu-SI 音軌",
-  "IndexNow＋Search Console 要求索引：annual-salary-median.html",
-  "Search Console 本趟未讀（成效、索引）：15:00 補"
+  "Search Console 要求建立索引：annual-salary-median.html、taipei-empty-homes.html、salary-mortgage.html（12/22 15:1x 再送仍配額滿；IndexNow 已送 annual-salary-median）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -986,6 +1020,19 @@
     "-58uPb_j7B8 音樂驗收：有波形"
    ],
    "missing": "Search Console 未讀；3 支新片音樂待驗收；第 7 點互動未做"
+  },
+  "2026-12-22 15:00": {
+   "ran_at": "2026-12-22 15:05–15:20 台北",
+   "result": "補完 12:00 未做的部分（18:00、21:00 兩支仍排程中）",
+   "done": [
+    "互動：YT 未回覆 0、薪資地圖 0 筆",
+    "Search Console 讀到 12/20：28 天 0 曝光 0 點擊",
+    "索引要求 annual-salary-median：配額滿",
+    "IndexNow（Bing）annual-salary-median 200",
+    "FqVZoBlUTYQ 音樂：有波形",
+    "數字：內容清單合計 9,381、最高單片 b9pBZ_gsP2s 1,927；造訪 12/22 至今 4"
+   ],
+   "missing": "Search Console 索引配額滿；SMi3F2Sdkj8、c3sPLKDu-SI 公開後驗收音樂"
   }
  },
  "log": [
@@ -1195,6 +1242,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-22T05:55:56.397Z",
+   "new": 0
+  },
+  "2026-12-22 15:00": {
+   "asof": "2026-12-22 15:10 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-22T07:10:06.306Z",
    "new": 0
   }
  }
