@@ -141,33 +141,39 @@
    }
   },
   "2026-12-22": {
-   "asof": "2026-12-22 05:55 台北（12/21 22:00 趟延後執行）",
+   "asof": "2026-12-22 14:05 台北（12:00 趟延後執行）",
    "yt_views_28d": 6338,
+   "yt_views_28d_asof": "2026-12-20",
+   "yt_views_48h": 6709,
    "subs": 3,
+   "monthly_viewers": 2867,
+   "watch_hours_28d": 13.2,
    "videos_now": {
-    "oX1TOsTBmTs": 1645,
-    "ga9E2vP9xTA": 244,
-    "b9pBZ_gsP2s": 1895,
-    "w5J5kGzNNVE": 1523,
-    "DC4W31Pff1E": 1210,
-    "-58uPb_j7B8": 1211,
-    "dSbrBxXAGMw": 1184
+    "oX1TOsTBmTs": 1643,
+    "ga9E2vP9xTA": 246,
+    "b9pBZ_gsP2s": 1924,
+    "w5J5kGzNNVE": 1550,
+    "DC4W31Pff1E": 1214,
+    "-58uPb_j7B8": 1233,
+    "dSbrBxXAGMw": 1288
    },
-   "yt_total_public_pages": 8912,
+   "yt_total_content_list": 9298,
    "top_video": {
     "id": "b9pBZ_gsP2s",
-    "views": 1895
+    "views": 1924
    },
+   "dSbrBxXAGMw_avg_view_pct": 79,
    "sc": {
     "asof": "2026-12-19",
     "impr": 0,
-    "clicks": 0
+    "clicks": 0,
+    "note": "本趟未重開 Search Console（未檢查）"
    },
    "site_visits": {
     "2026-12-19": 9,
     "2026-12-20": 12,
     "2026-12-21": 11,
-    "2026-12-22_so_far": 3
+    "2026-12-22_so_far": 4
    }
   }
  },
@@ -208,6 +214,12 @@
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查（Search Console 資料到 12/19 全站 0 曝光）",
    "forms": "匿名薪資表單 0 筆"
+  },
+  "2026-12-22 12:00": {
+   "yt_comments": "Studio 未回覆篩選＝0 則（先前 3 則已由「YT 留言自動回覆」排程處理；-58uPb_j7B8 留言數 2、oX1TOsTBmTs 4 含回覆）",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆"
   }
  },
  "shorts": [
@@ -377,7 +389,7 @@
    "views_24h": null,
    "views_7d": null,
    "bg": "B",
-   "music_check": "待下一趟重開編輯器看波形",
+   "music_check": "12/22 14:00 編輯器音軌有波形＝Retro 已在（歌名列未顯示）",
    "check7": {
     "ok": [
      1,
@@ -429,6 +441,126 @@
      {
       "n": 7,
       "why": "發片後停留互動未做（排程時間用在 3 支片與文章）"
+     }
+    ]
+   }
+  },
+  {
+   "bg": "G",
+   "views_24h": null,
+   "views_7d": null,
+   "d": "2026-12-22",
+   "slot": 12,
+   "id": "FqVZoBlUTYQ",
+   "url": "https://youtube.com/shorts/FqVZoBlUTYQ",
+   "line": "①錯置比",
+   "topic": "新竹市 14,641 間 vs 16,363 戶差 1,722 戶（0.89）；新竹縣 20,776 vs 9,139 多 11,637 間（2.27）",
+   "title": "新竹市空屋不夠分，隔壁新竹縣卻多 1.1 萬間？",
+   "status": "公開 14:3x",
+   "style_note": "G 分屏：左公寓照片新竹市紅字、右空房照片新竹縣綠字，中間黃線；減法卡→錯置比卡→CTA",
+   "tags": [
+    "新竹空屋",
+    "新竹縣",
+    "租金補貼",
+    "空屋率",
+    "台灣房價"
+   ],
+   "music": "Rain Fuse（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」；下一趟驗收",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（12:00 趟延後到 14:00 才跑，時間用在 3 支片與文章）"
+     }
+    ]
+   }
+  },
+  {
+   "bg": "G",
+   "views_24h": null,
+   "views_7d": null,
+   "d": "2026-12-22",
+   "slot": 18,
+   "id": "SMi3F2Sdkj8",
+   "url": "https://youtube.com/shorts/SMi3F2Sdkj8",
+   "line": "④年薪中位數",
+   "topic": "平均 80.6 萬 vs 中位數 60.2 萬；1/4 低於 45.0 萬；前 10% 高於 143.9 萬",
+   "title": "平均年薪 80.6 萬，你卻領不到？中位數只有 60.2 萬",
+   "status": "已排程 2026-12-22 18:00 公開",
+   "style_note": "G 分屏：中位數黃 vs 平均白；差額卡→四分位→十分位→CTA 匿名加入薪資地圖",
+   "tags": [
+    "薪資中位數",
+    "年薪中位數",
+    "平均薪資",
+    "台灣薪水",
+    "主計總處"
+   ],
+   "music": "Tropic Fuse 已送出（排程中、尚未公開），看到「編輯的影片正在處理中」；公開後驗收",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "miss": [
+     {
+      "n": 6,
+      "why": "排程中，公開後才算"
+     },
+     {
+      "n": 7,
+      "why": "未公開"
+     }
+    ]
+   }
+  },
+  {
+   "bg": "G",
+   "views_24h": null,
+   "views_7d": null,
+   "d": "2026-12-22",
+   "slot": 21,
+   "id": "c3sPLKDu-SI",
+   "url": "https://youtube.com/shorts/c3sPLKDu-SI",
+   "line": "②月薪÷房貸（年薪版）",
+   "topic": "980 萬房貸一年 38.9 萬：新竹市年薪中位數 93.9 萬占 41%、彰化縣 48.3 萬占 81%",
+   "title": "同一間 980 萬的房子，新竹市上班繳 41%，彰化上班繳 81%",
+   "status": "已排程 2026-12-22 21:00 公開",
+   "style_note": "G 分屏：新竹市綠 41% vs 彰化紅 81%；房貸算式→除法卡→差 45.6 萬（註明工作地、全國房價）→CTA",
+   "tags": [
+    "房貸試算",
+    "年薪中位數",
+    "新竹薪水",
+    "彰化薪水",
+    "台灣房價"
+   ],
+   "music": "Somewhere Fuse 已送出（排程中），看到「編輯的影片正在處理中」；公開後驗收",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "miss": [
+     {
+      "n": 6,
+      "why": "排程中"
+     },
+     {
+      "n": 7,
+      "why": "未公開"
      }
     ]
    }
@@ -607,6 +739,32 @@
     }
    },
    "indexnow": null
+  },
+  {
+   "d": "2026-12-22",
+   "url": "https://tw-home-go.github.io/annual-salary-median.html",
+   "title": "年薪中位數 60.2 萬：你的縣市、行業排第幾？拿去繳 980 萬房貸要幾成",
+   "kw": "年薪中位數／薪資中位數 2025／平均薪資",
+   "short": [
+    "SMi3F2Sdkj8",
+    "c3sPLKDu-SI"
+   ],
+   "debate": {
+    "d": "2026-12-22",
+    "ais": [],
+    "rounds": 0,
+    "status": "未辯論",
+    "why": "12/21 送 ChatGPT 的辯論提示被 auto mode 擋下，本趟未再送；Claude 照四條件自審",
+    "idea": "同一間 980 萬房子，房貸占年薪中位數依工作地縣市 41%～81%（新竹市 vs 彰化縣），加行業、年齡表與選縣市試算",
+    "self_score": {
+     "原創": 7,
+     "可查證": 9,
+     "有人搜": 9,
+     "能追蹤": 8
+    }
+   },
+   "sources_checked": "主計總處新聞稿 PDF 第 1、3、5 頁親自看過（60.2／80.6、分位數、表 3 縣市）",
+   "indexnow": null
   }
  ],
  "seo_list": [
@@ -646,6 +804,16 @@
    "title": "月薪 3.8 萬買得起房嗎？",
    "url": "https://tw-home-go.github.io/salary-mortgage.html",
    "d": "2026-12-21",
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "tag": "⚪ 新文章",
+   "index": "待要求"
+  },
+  {
+   "title": "年薪中位數 60.2 萬：各縣市排第幾？",
+   "url": "https://tw-home-go.github.io/annual-salary-median.html",
+   "d": "2026-12-22",
    "impr": null,
    "clicks": null,
    "pos": null,
@@ -700,22 +868,46 @@
    "song": "Sugar Zone",
    "style": "electronic/upbeat",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-22",
+   "video": "FqVZoBlUTYQ",
+   "song": "Rain Fuse",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-22",
+   "video": "SMi3F2Sdkj8",
+   "song": "Tropic Fuse",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-22",
+   "video": "c3sPLKDu-SI",
+   "song": "Somewhere Fuse",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
   "w5J5kGzNNVE（12/21 12:10 編輯器音軌有波形、原檔無聲＝音樂已在；歌名列未顯示）",
   "b9pBZ_gsP2s（有音軌、歌名未顯示）",
   "ga9E2vP9xTA（有音軌、歌名未顯示）",
-  "-58uPb_j7B8（12/22 05:57 重加 Retro，處理中，下一趟驗收）"
+  "FqVZoBlUTYQ（12/22 14:3x 加 Rain Fuse 處理中，待驗收）",
+  "SMi3F2Sdkj8（排程中加 Tropic Fuse，18:00 公開後驗收）",
+  "c3sPLKDu-SI（排程中加 Somewhere Fuse，21:00 公開後驗收）"
  ],
  "queue": [
-  "驗收 -58uPb_j7B8 音樂（12/22 05:57 重加 Retro）",
   "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html（12/22 05:5x 配額已滿，再送）",
   "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html",
   "回覆 2 則留言（等使用者同意草稿）",
-  "12/22（雙日）3 支 Shorts 都用 G 分屏",
   "12/23 12:30 後讀 b9pBZ_gsP2s；12/24 讀 w5J5kGzNNVE；12/24 22:00 讀 12/21 三支的 bgtest（含 slot 比較）",
-  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）"
+  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）",
+  "15:00／隔天 12:00：驗收 FqVZoBlUTYQ（Rain Fuse）；18:00、21:00 公開後驗收 SMi3F2Sdkj8、c3sPLKDu-SI 音軌",
+  "IndexNow＋Search Console 要求索引：annual-salary-median.html",
+  "Search Console 本趟未讀（成效、索引）：15:00 補"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -781,6 +973,19 @@
     "數字：YT 28 天 6,338、訂閱 3、12/21 三支各約 1,200；造訪 12/21 11"
    ],
    "missing": "Search Console 索引配額滿；-58uPb_j7B8 音樂待驗收"
+  },
+  "2026-12-22 12:00": {
+   "ran_at": "2026-12-22 13:55–14:50 台北（延後）",
+   "result": "大致完成（音樂驗收、Search Console 待 15:00）",
+   "done": [
+    "互動：YT 未回覆 0、薪資地圖 0 筆",
+    "數字：YT 48h 6,709、28 天 6,338（到 12/20）、訂閱 3；造訪 12/21 11、12/22 至今 4",
+    "3 支 Shorts（背景 G）：FqVZoBlUTYQ 公開、SMi3F2Sdkj8 排 18:00、c3sPLKDu-SI 排 21:00；3 支音樂已送出",
+    "SEO 文章 annual-salary-median.html（未辯論）",
+    "改善：首頁薪資對照加各縣市排名連結；追蹤頁 2-3 新紀錄；data.js?v=1222",
+    "-58uPb_j7B8 音樂驗收：有波形"
+   ],
+   "missing": "Search Console 未讀；3 支新片音樂待驗收；第 7 點互動未做"
   }
  },
  "log": [
@@ -844,6 +1049,17 @@
     "-58uPb_j7B8 排程片送出的音樂沒存上"
    ],
    "fix": "排程中（未公開）的影片加音樂可能不會生效，之後在公開後再加或下一趟一定看波形"
+  },
+  {
+   "d": "2026-12-22 12:00",
+   "done": "見 run",
+   "stuck": [
+    "內建瀏覽器 Studio 又是別的頻道，channel_switcher 點 tp-yt-paper-icon-item 切到 Home Go 成功",
+    "Chrome 也在別的頻道，同法切到 Home Go（未切回）",
+    "排程時間下拉選項文字是「下午6:00」「晚上9:00」（不是下午9:00）",
+    "內建瀏覽器截圖座標與 ref 座標比例不同，點 ref 才準"
+   ],
+   "fix": "12/21 三支 B 背景 16–20 小時都在 1,200–1,300、看完 79%：題目換到薪資線（④②），背景 G 第一次上；72 小時後比 B／G 與 slot"
   }
  ],
  "bgtest": [
@@ -899,6 +1115,39 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-24 22:00"
+  },
+  {
+   "d": "2026-12-22",
+   "v": "FqVZoBlUTYQ",
+   "type": "G",
+   "slot": 12,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-25 22:00"
+  },
+  {
+   "d": "2026-12-22",
+   "v": "SMi3F2Sdkj8",
+   "type": "G",
+   "slot": 18,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-25 22:00"
+  },
+  {
+   "d": "2026-12-22",
+   "v": "c3sPLKDu-SI",
+   "type": "G",
+   "slot": 21,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-25 22:00"
   }
  ],
  "improvements": [
@@ -916,6 +1165,11 @@
    "d": "2026-12-21 12:00",
    "what": "首頁月薪試算結果加一句「要只占三分之一，月薪約 X 元」＋連到新文章 salary-mortgage.html",
    "why": "YT 48 小時 3,792 觀看但網站當天才 5 人；專案終點是 1,000 人用過試算，讓試算結果多一個想分享的數字並導到可多參數試算的文章"
+  },
+  {
+   "d": "2026-12-22",
+   "what": "首頁薪資對照那一行加「各縣市排名 →」連到新文章 annual-salary-median.html；追蹤頁 2-3 加房貸占年薪紀錄（data.js?v=1222）",
+   "why": "YT 48 小時 6,709 觀看、網站 12/21 只 11 人；選完縣市行業的人多一個能比較、能分享的頁面"
   }
  ],
  "salary": {
@@ -929,6 +1183,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-21T21:50:01Z",
+   "new": 0
+  },
+  "2026-12-22 12:00": {
+   "asof": "2026-12-22 13:56 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-22T05:55:56.397Z",
    "new": 0
   }
  }
