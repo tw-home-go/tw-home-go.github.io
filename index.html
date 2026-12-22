@@ -22,7 +22,7 @@
 {"@type":"Question","name":"月薪中位數買中位數房子，房貸占多少？","acceptedAnswer":{"@type":"Answer","text":"以全國中位數房價 980 萬元、貸八成、利率 2.282%、324 期試算，每月約 32,435 元，占經常性薪資中位數 38,406 元的 84%。"}},
 {"@type":"Question","name":"低用電住宅就是空屋嗎？","acceptedAnswer":{"@type":"Answer","text":"不一定。內政部以 11、12 月平均每月用電 60 度以下的住宅推估，可能包含待售、待修或偶爾使用的房子。"}}]}]}
 </script>
-<script src="data.js?v=1221"></script>
+<script src="data.js?v=1222"></script>
 <script src="map.js"></script>
 <style>
 :root{--bg:#0a0a0d;--panel:#16151b;--fg:#f6f2e8;--muted:#a9a4b6;--ac:#f2c14e;--ac2:#9b6bff;--hot:#ff5a5f}
@@ -221,7 +221,7 @@ $('wb').innerHTML=BON.map(b=>'<option value="'+b+'">年終 '+b+' 個月</option>
 function yearly(){return Math.round((+$('sal').value||0)*(12+(+$('wb').value||0))/1e3)/10}
 function pr(y){const P=W.pct;if(y<P[0][1])return '不到 10';if(y>=P[P.length-1][1])return '超過 90';for(let i=1;i<P.length;i++){if(y<P[i][1]){const [a,va]=P[i-1],[b,vb]=P[i];return Math.round(a+(b-a)*(y-va)/(vb-va))}}}
 function wage(){const y=yearly(),c=$('wc').value,i=$('wi').value,m=W.county[c],im=W.ind[i];ls('hg-wc',c);ls('hg-wi',i);ls('hg-wb',$('wb').value);
-  $('wl').innerHTML='年薪約 <b>'+y+'</b> 萬・全台贏過 <em>'+pr(y)+'%</em>'+(m?'・'+esc(c.slice(0,2))+'中位數 <b>'+m[0]+'</b> 萬':'')+(im?'・'+esc(i.replace('業','').slice(0,5))+' <b>'+im+'</b> 萬':'');
+  $('wl').innerHTML='年薪約 <b>'+y+'</b> 萬・全台贏過 <em>'+pr(y)+'%</em>'+(m?'・'+esc(c.slice(0,2))+'中位數 <b>'+m[0]+'</b> 萬':'')+(im?'・'+esc(i.replace('業','').slice(0,5))+' <b>'+im+'</b> 萬':'')+' <a href="annual-salary-median.html" style="color:var(--ac)">各縣市排名 →</a>';
   if(mode==='w')show(cur)}
 ['sal','wc','wi','wb'].forEach(id=>$(id).addEventListener(id==='sal'?'input':'change',wage));wage();
 if(API)fetch(API).then(r=>r.json()).then(j=>{if(j&&j.ok){crowd=j;if(mode==='w')show(cur)}}).catch(()=>{});
