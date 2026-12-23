@@ -204,12 +204,45 @@
     "2026-12-21": 11,
     "2026-12-22_so_far": 4
    }
+  },
+  "2026-12-23": {
+   "asof": "2026-12-23 12:15 台北",
+   "subs": 4,
+   "videos_now": {
+    "oX1TOsTBmTs": 1646,
+    "ga9E2vP9xTA": 250,
+    "b9pBZ_gsP2s": 1967,
+    "w5J5kGzNNVE": 1799,
+    "DC4W31Pff1E": 1219,
+    "-58uPb_j7B8": 1555,
+    "dSbrBxXAGMw": 1697,
+    "FqVZoBlUTYQ": 1289,
+    "SMi3F2Sdkj8": 313,
+    "c3sPLKDu-SI": 496
+   },
+   "yt_total_content_list": 12231,
+   "top_video": {
+    "id": "b9pBZ_gsP2s",
+    "views": 1967
+   },
+   "sc": {
+    "asof": "2026-12-21",
+    "impr": 0,
+    "clicks": 0
+   },
+   "site_visits": {
+    "2026-12-19": 9,
+    "2026-12-20": 12,
+    "2026-12-21": 11,
+    "2026-12-22": 10,
+    "2026-12-23_so_far": 3
+   }
   }
  },
  "gate": {
   "site_7d_avg": null,
   "yt_7d_avg": null,
-  "max_single": 1927,
+  "max_single": 1992,
   "passed": false
  },
  "interactions": {
@@ -254,6 +287,12 @@
    "yt_comments": "Studio 未回覆篩選＝0 則",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查（Search Console 資料到 12/20 全站 0 曝光，無網頁資料）",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-23 12:00": {
+   "yt_comments": "Studio 內容清單留言數與昨天相同（-58uPb_j7B8 2、oX1TOsTBmTs 4），無新留言",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查（Search Console 資料到 12/21 全站 0 曝光）",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -557,7 +596,8 @@
       "why": "未公開"
      }
     ]
-   }
+   },
+   "music_check": "12/23 12:3x 編輯器音軌整段有波形（原檔只有提示音）＝音樂已在；公開頁未顯示歌名"
   },
   {
    "bg": "G",
@@ -598,7 +638,8 @@
       "why": "未公開"
      }
     ]
-   }
+   },
+   "music_check": "12/23 12:3x 編輯器音軌整段有波形＝音樂已在；公開頁未顯示歌名"
   }
  ],
  "articles": [
@@ -800,6 +841,30 @@
    },
    "sources_checked": "主計總處新聞稿 PDF 第 1、3、5 頁親自看過（60.2／80.6、分位數、表 3 縣市）",
    "indexnow": "2026-12-22 15:1x Bing 200"
+  },
+  {
+   "d": "2026-12-23",
+   "url": "https://tw-home-go.github.io/tainan-empty-homes.html",
+   "title": "台南空屋率六都最高，為什麼還不夠租補家庭一戶分一間？",
+   "kw": "台南空屋／台南租金補貼／台南空屋率",
+   "short": "queue:homego_tn.mp4",
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [],
+    "rounds": 0,
+    "status": "未辯論",
+    "why": "12/21 送外部 AI 被 auto mode 擋下，本趟未再送；Claude 照四條件自審",
+    "idea": "空屋率高≠夠住：台南 10.9% 六都最高，比值仍 0.97、差 2,811 戶；台南＋高雄合計多 1,960 間",
+    "self_score": {
+     "原創": 7,
+     "可查證": 9,
+     "有人搜": 8,
+     "能追蹤": 8
+    }
+   },
+   "sources_checked": "公視、經濟日報（引內政部）台南 83,353／10.9%；data.js 行政院租補 86,164；主計總處台南年薪中位數 55.3 萬",
+   "indexnow": "2026-12-23",
+   "index_req": "2026-12-23 已要求建立索引"
   }
  ],
  "seo_list": [
@@ -829,31 +894,44 @@
    "title": "台北空屋夠租補家庭住嗎？",
    "url": "https://tw-home-go.github.io/taipei-empty-homes.html",
    "d": "2026-12-21",
-   "impr": null,
-   "clicks": null,
+   "impr": 0,
+   "clicks": 0,
    "pos": null,
    "tag": "⚪ 新文章",
-   "index": "待要求"
+   "index": "12/23 已要求建立索引",
+   "asof": "2026-12-21"
   },
   {
    "title": "月薪 3.8 萬買得起房嗎？",
    "url": "https://tw-home-go.github.io/salary-mortgage.html",
    "d": "2026-12-21",
-   "impr": null,
-   "clicks": null,
+   "impr": 0,
+   "clicks": 0,
    "pos": null,
    "tag": "⚪ 新文章",
-   "index": "待要求"
+   "index": "12/23 已要求建立索引",
+   "asof": "2026-12-21"
   },
   {
    "title": "年薪中位數 60.2 萬：各縣市排第幾？",
    "url": "https://tw-home-go.github.io/annual-salary-median.html",
    "d": "2026-12-22",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪ 新文章",
+   "index": "12/23 已要求建立索引",
+   "asof": "2026-12-21"
+  },
+  {
+   "title": "台南空屋率六都最高，為什麼還不夠分？",
+   "url": "https://tw-home-go.github.io/tainan-empty-homes.html",
+   "d": "2026-12-23",
    "impr": null,
    "clicks": null,
    "pos": null,
    "tag": "⚪ 新文章",
-   "index": "待要求"
+   "index": "12/23 已要求"
   }
  ],
  "music_used": [
@@ -930,18 +1008,13 @@
   "w5J5kGzNNVE（12/21 12:10 編輯器音軌有波形、原檔無聲＝音樂已在；歌名列未顯示）",
   "b9pBZ_gsP2s（有音軌、歌名未顯示）",
   "ga9E2vP9xTA（有音軌、歌名未顯示）",
-  "SMi3F2Sdkj8（排程中加 Tropic Fuse，18:00 公開後驗收）",
-  "c3sPLKDu-SI（排程中加 Somewhere Fuse，21:00 公開後驗收）",
   "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
-  "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html（12/22 05:5x 配額已滿，再送）",
-  "Search Console 要求建立索引：taipei-empty-homes.html、salary-mortgage.html",
+  "12/23 三支 Shorts 待上傳（每日上傳上限）：{\"d\": \"2026-12-23\", \"status\": \"待上傳：12:1x 上傳第 1 支時 Studio 顯示「已達每日上傳數量上限」（24 小時滾動，12/22 三支約 14:00–14:50 上傳），發布鈕無法按、未留下草稿\", \"files\": [{\"file\": \"/home/claude/homego_tn.mp4\", \"slot_plan\": \"第 1 支（公開）\", \"bg\": \"B\", \"line\": \"①錯置比\", \"title\": \"台南空屋率六都最高，還不夠分？一戶分一間差 2,811 戶 #台南 #空屋 #shorts\", \"article\": \"tainan-empty-homes.html\"}, {\"file\": \"/home/claude/homego_edu.mp4\", \"slot_plan\": \"18:00\", \"bg\": \"B\", \"line\": \"②月薪÷房貸（行業）\", \"title\": \"教育業年薪中位數 41.5 萬，980 萬房貸要繳 94%？ #房貸 #薪水 #shorts\", \"note\": \"金融保險業 114.3 萬只要 34%\"}, {\"file\": \"/home/claude/homego_tax.mp4\", \"slot_plan\": \"21:00\", \"bg\": \"B\", \"line\": \"③囤房稅政策\", \"title\": \"囤房稅 2.0 有用嗎？出租多 6 萬件，閒置只少 2 萬 #囤房稅 #空屋 #shorts\", \"src\": \"https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0a4eda97480144648fa6f9a884437348\"}], \"gen\": \"影片範本在 /home/claude/vid（t.html＋cfg.py＋rec.js）；工作區被清掉時照 cfg.py 內容重做\"}",
   "回覆 2 則留言（等使用者同意草稿）",
   "12/23 12:30 後讀 b9pBZ_gsP2s；12/24 讀 w5J5kGzNNVE；12/24 22:00 讀 12/21 三支的 bgtest（含 slot 比較）",
-  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）",
-  "15:00／隔天 12:00：驗收 FqVZoBlUTYQ（Rain Fuse）；18:00、21:00 公開後驗收 SMi3F2Sdkj8、c3sPLKDu-SI 音軌",
-  "Search Console 要求建立索引：annual-salary-median.html、taipei-empty-homes.html、salary-mortgage.html（12/22 15:1x 再送仍配額滿；IndexNow 已送 annual-salary-median）"
+  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -1033,6 +1106,20 @@
     "數字：內容清單合計 9,381、最高單片 b9pBZ_gsP2s 1,927；造訪 12/22 至今 4"
    ],
    "missing": "Search Console 索引配額滿；SMi3F2Sdkj8、c3sPLKDu-SI 公開後驗收音樂"
+  },
+  "2026-12-23 12:00": {
+   "ran_at": "2026-12-23 12:09–12:45 台北",
+   "result": "沒成功（Shorts 被每日上傳上限擋下）",
+   "done": [
+    "互動：YT 無新留言、薪資地圖 n=0",
+    "數字：內容清單合計 12,231、最高單片 b9pBZ_gsP2s 1,992（成效洞察）、訂閱 4；SC 到 12/21 0 曝光；造訪 12/22 10、12/23 至今 3",
+    "SEO 文章 tainan-empty-homes.html（未辯論）＋IndexNow＋Search Console 要求索引",
+    "索引要求補送 annual-salary-median、taipei-empty-homes、salary-mortgage 成功",
+    "改善：首頁地圖台南、高雄卡片連到新文章；追蹤頁 1-2、3-2 新紀錄（囤房稅 2.0 第二年）；data.js?v=1223",
+    "音樂驗收：SMi3F2Sdkj8、c3sPLKDu-SI 有波形",
+    "bgtest：b9pBZ_gsP2s 續看 60.4%、平均觀看 81%、1,992 次"
+   ],
+   "missing": "3 支 Shorts（B 背景）已做好，Studio 顯示已達每日上傳數量上限，未上傳；15:00 那趟再試，仍不行就 12/24"
   }
  },
  "log": [
@@ -1107,6 +1194,16 @@
     "內建瀏覽器截圖座標與 ref 座標比例不同，點 ref 才準"
    ],
    "fix": "12/21 三支 B 背景 16–20 小時都在 1,200–1,300、看完 79%：題目換到薪資線（④②），背景 G 第一次上；72 小時後比 B／G 與 slot"
+  },
+  {
+   "d": "2026-12-23 12:00",
+   "done": "見 run",
+   "stuck": [
+    "Studio 已達每日上傳數量上限（未電話驗證的頻道 24 小時內 3 支），12:00 那趟無法上傳；發布鈕停用、未留草稿",
+    "內建瀏覽器與 Chrome 的 YouTube 都在別的頻道（Chrome 原本是一人一本），已切到 Home Go，未切回",
+    "Search Console 網址審查：在審查頁頂端搜尋框再輸入不會換頁，要回概述頁再輸入"
+   ],
+   "fix": "12/22 G 背景三支 22 小時：12 點 1,289、18 點 313、21 點 496；12/21 B 三支 1,219–1,697。薪資線（④②）兩支都低，今天回到①錯置比＋B；每日 3 支會撞上傳上限，建議每天第 1 支改在 15:00 後上傳或錯開"
   }
  ],
  "bgtest": [
@@ -1114,11 +1211,13 @@
    "d": "2026-12-20",
    "v": "b9pBZ_gsP2s",
    "type": "B",
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-23 12:30"
+   "shown": "未讀到（成效洞察只有比例）",
+   "chose": 60.4,
+   "avgpct": 81,
+   "views": 1992,
+   "read_after": "2026-12-23 12:30",
+   "engaged": 1072,
+   "read_at": "2026-12-23 12:33"
   },
   {
    "d": "2026-12-21",
@@ -1254,6 +1353,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-22T07:10:06.306Z",
+   "new": 0
+  },
+  "2026-12-23 12:00": {
+   "asof": "2026-12-23 12:10 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-23T04:09:51.932Z",
    "new": 0
   }
  }
