@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset=utf-8><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:720px;height:1280px;overflow:hidden}
+body{font-family:'Noto Sans CJK TC','Inter',sans-serif;color:#fff;position:relative;background:radial-gradient(circle at 50% 58%,#1d1430,#07050c 72%)}
+.y{color:#ffd21f}.r{color:#ff4d6d}.g{color:#3dff9a}.c{color:#4fe3ff}
+#hook{position:absolute;left:40px;right:40px;top:80px;font-weight:900;font-size:62px;line-height:1.18;text-shadow:0 4px 18px rgba(0,0,0,.7)}
+#hook small{display:block;font-size:30px;font-weight:700;opacity:.85;margin-top:12px}
+#map{position:absolute;left:150px;top:380px}
+#bars{position:absolute;left:50px;right:50px;top:420px}
+.bar{margin:0 0 46px}.bar .l{font:800 34px 'Noto Sans CJK TC';margin-bottom:10px}
+.bar .t{height:74px;background:#ffffff14;border-radius:14px;overflow:hidden;position:relative}
+.bar .f{height:100%;border-radius:14px}
+.bar .n{position:absolute;right:16px;top:8px;font:900 50px Inter}
+#big{position:absolute;left:0;right:0;top:430px;text-align:center}
+#big .k{font:900 150px Inter;line-height:1;text-shadow:0 0 40px rgba(255,77,109,.5)}
+#big .u{font:900 50px 'Noto Sans CJK TC';margin-top:8px}
+#big .s{font:700 34px 'Noto Sans CJK TC';margin-top:26px;opacity:.9;padding:0 40px;line-height:1.4}
+#cap{position:absolute;left:30px;right:30px;bottom:190px;text-align:center;font:900 58px 'Noto Sans CJK TC';line-height:1.2;
+ -webkit-text-stroke:10px #000;paint-order:stroke fill}
+#name{position:absolute;left:50%;transform:translateX(-50%);bottom:282px;font:800 26px 'Noto Sans CJK TC';background:#2f6bff;padding:6px 18px;border-radius:10px}
+#ask{position:absolute;left:60px;right:60px;top:760px;background:#000d;border:3px solid #fff3;border-radius:22px;padding:22px;text-align:center;font:900 40px 'Noto Sans CJK TC';line-height:1.35}
+#ask .go{display:block;color:#3dff9a;font-size:44px;margin-top:10px}
+#st{position:absolute;right:36px;top:330px;font:900 34px 'Noto Sans CJK TC';padding:8px 18px;border-radius:12px;transform:rotate(6deg)}
+#src{position:absolute;left:40px;right:40px;bottom:60px;font:600 20px 'Noto Sans CJK TC';opacity:.6}
+#tag{position:absolute;left:40px;bottom:100px;font:700 22px 'Noto Sans CJK TC';padding:6px 14px;border-radius:999px;background:#ffffff1c;border:1px solid #fff4}
+</style></head><body>
+<div id=hook></div>
+<svg id=map width=420 height=700 viewBox="0 0 300 500"><path d="M210,17 L237,38 L268,56 L249,114 L252,135 L221,198 L200,281 L163,371 L132,434 L125,490 L111,485 L94,424 L53,392 L32,337 L39,274 L63,198 L88,156 L132,86 L156,52 L194,34 Z" id=tw fill="#1a1530" stroke="#b28cff" stroke-width="2"/><g id=pts></g></svg>
+<div id=bars></div><div id=big></div><div id=st></div>
+<div id=ask></div><div id=name>台灣住得起嗎 Home Go</div><div id=cap></div><div id=src></div>
+<script>
+const C=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ease=x=>1-Math.pow(1-cl(x),3);
+const fmt=(v,dp)=>dp?v.toFixed(dp):Math.round(v).toLocaleString('en-US');
+$('hook').innerHTML=C.hook;$('src').textContent=C.src;
+$('pts').innerHTML=(C.pts||[]).map((p,i)=>`<circle cx=${p[0]} cy=${p[1]} r=16 fill="${p[2]}" id="p${i}"/><circle cx=${p[0]} cy=${p[1]} r=30 fill=none stroke="${p[2]}" stroke-width=2 id="q${i}"/>`).join('');
+if(C.glow)$('tw').setAttribute('fill','#2a1f4d');
+$('bars').innerHTML=C.bars.map((b,i)=>`<div class=bar id=b${i}><div class=l>${b.l}</div><div class=t><div class=f id=f${i} style="background:${b.c}"></div><div class=n id=n${i}></div></div></div>`).join('');
+$('big').innerHTML=`<div class=k style="color:${C.big.c}">${C.big.k}</div><div class=u>${C.big.u}</div><div class=s>${C.big.s}</div>`;
+$('ask').innerHTML=C.ask+'<span class=go>點頭像，首頁有連結</span>';
+$('st').textContent=C.st[0];$('st').style.background=C.st[1];$('st').style.color=C.st[2]||'#fff';
+const mx=Math.max(...C.bars.map(b=>b.v));
+window.setT=t=>{
+ // hook visible whole video but shrinks after 3s
+ const h=$('hook');h.style.opacity=t<3?ease(t/0.3):1;h.style.transform=`scale(${t<3?1:1-0.12*ease((t-3)/0.4)})`;h.style.transformOrigin='left top';
+ // map 0-3.2
+ const m=$('map');m.style.opacity=t<3?ease(t/0.4):1-ease((t-3)/0.4);
+ (C.pts||[]).forEach((p,i)=>{const ph=(t*1.6+i*0.5)%1;$('q'+i).setAttribute('r',20+40*ph);$('q'+i).style.opacity=1-ph;$('p'+i).style.opacity=t>0.3+i*0.5?1:0});
+ // bars 3.2-7.6
+ const bo=t<3.2?0:t<7.4?ease((t-3.2)/0.4):1-ease((t-7.4)/0.3);$('bars').style.opacity=bo;
+ C.bars.forEach((b,i)=>{const k=ease((t-3.5-i*0.9)/1.2);$('f'+i).style.width=(100*b.v/mx*k)+'%';$('n'+i).textContent=fmt(b.v*k,b.dp)+(b.u||'')});
+ // big 7.7-11.4
+ const g=$('big');g.style.opacity=t<7.7?0:t<11.2?ease((t-7.7)/0.3):1-ease((t-11.2)/0.3);g.style.transform=`scale(${0.7+0.3*ease((t-7.7)/0.35)})`;
+ const st=$('st');st.style.opacity=(t>0.6&&t<3)||(t>8.3&&t<11.2)?1:0;
+ if(t>8.3)st.textContent=C.st2[0],st.style.background=C.st2[1],st.style.color=C.st2[2]||'#000';else st.textContent=C.st[0],st.style.background=C.st[1],st.style.color=C.st[2]||'#fff';
+ // ask 11.4-end
+ const a=$('ask');a.style.opacity=t<11.4?0:ease((t-11.4)/0.3);a.style.transform=`translateY(${40*(1-ease((t-11.4)/0.4))}px)`;
+ // captions
+ let c='';for(const [s,x] of C.cap) if(t>=s)c=x;$('cap').innerHTML=c;
+ $('name').style.opacity=c?1:0;
+};
+setT(0);
+</script></body></html>
