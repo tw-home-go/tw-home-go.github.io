@@ -22,7 +22,7 @@
 {"@type":"Question","name":"月薪中位數買中位數房子，房貸占多少？","acceptedAnswer":{"@type":"Answer","text":"以全國中位數房價 980 萬元、貸八成、利率 2.282%、324 期試算，每月約 32,435 元，占經常性薪資中位數 38,406 元的 84%。"}},
 {"@type":"Question","name":"低用電住宅就是空屋嗎？","acceptedAnswer":{"@type":"Answer","text":"不一定。內政部以 11、12 月平均每月用電 60 度以下的住宅推估，可能包含待售、待修或偶爾使用的房子。"}}]}]}
 </script>
-<script src="data.js?v=1222"></script>
+<script src="data.js?v=1223"></script>
 <script src="map.js"></script>
 <style>
 :root{--bg:#0a0a0d;--panel:#16151b;--fg:#f6f2e8;--muted:#a9a4b6;--ac:#f2c14e;--ac2:#9b6bff;--hot:#ff5a5f}
@@ -193,7 +193,7 @@ function draw(){const val=n=>mode==='e'?it[n].ratio:(wm(n)==null?'—':wm(n));
   $('mapTitle').innerHTML=mode==='e'?esc(S.map.title)+'<span>低用電住宅 ÷ 租金補貼核定戶數，點縣市看數字</span>':'22 縣市年薪中位數（萬元）<span>主計總處 114 年・依工作地點・點縣市和自己比</span>';
   $('legend').innerHTML=mode==='e'?'<i style="background:#ff5a5f">不夠 &lt;0.9</i><i style="background:#f2c14e">差不多</i><i style="background:#9b6bff">偏多 &gt;1.2</i>':'<i style="background:#ff5a5f">&lt;52 萬</i><i style="background:#f2c14e">52–60</i><i style="background:#9b6bff">&gt;60 萬</i>';
   show(cur)}
-const ART={'台中市':['taichung-empty-homes.html','台中為什麼不夠 →'],'台北市':['taipei-empty-homes.html','台北空屋率最低還不夠 →'],'新北市':['taipei-empty-homes.html','雙北合起來算 →']};
+const ART={'台中市':['taichung-empty-homes.html','台中為什麼不夠 →'],'台北市':['taipei-empty-homes.html','台北空屋率最低還不夠 →'],'新北市':['taipei-empty-homes.html','雙北合起來算 →'],'台南市':['tainan-empty-homes.html','台南空屋率最高還不夠 →'],'高雄市':['tainan-empty-homes.html','台南＋高雄合起來算 →']};
 function show(n){const x=it[n];if(!x)return;cur=n;svg.querySelectorAll('path').forEach(p=>p.classList.toggle('on',p.dataset.n===n));
   if(mode==='e'){const c=col(x.ratio);$('card').style.setProperty('--cc',c);
   $('card').innerHTML='<div class="t"><b>'+esc(n)+'</b><em>'+x.ratio+'</em></div><div class="row"><div><b>'+fmt(x.empty)+'</b><span>低用電住宅</span></div><div><b>'+fmt(x.sub)+'</b><span>領租補家庭</span></div></div><p>'+(x.sub>x.empty?'一戶分一間，還差 '+fmt(x.sub-x.empty)+' 戶':'一戶分一間，還多 '+fmt(x.empty-x.sub)+' 間')+'</p><a href="'+(ART[n]?ART[n][0]:'track.html#'+x.link)+'">'+(ART[n]?ART[n][1]:'看同類縣市 →')+'</a>';return}
