@@ -237,6 +237,29 @@
     "2026-12-22": 10,
     "2026-12-23_so_far": 3
    }
+  },
+  "2026-12-23 15:00": {
+   "asof": "2026-12-23 15:15 台北",
+   "videos_now": {
+    "oX1TOsTBmTs": 1646,
+    "ga9E2vP9xTA": 250,
+    "b9pBZ_gsP2s": 1968,
+    "w5J5kGzNNVE": 1807,
+    "DC4W31Pff1E": 1219,
+    "-58uPb_j7B8": 1578,
+    "dSbrBxXAGMw": 1706,
+    "FqVZoBlUTYQ": 1319,
+    "SMi3F2Sdkj8": 334,
+    "c3sPLKDu-SI": 514
+   },
+   "yt_total_content_list": 12341,
+   "top_video": {
+    "id": "b9pBZ_gsP2s",
+    "views": 1968
+   },
+   "sc": {
+    "note": "本趟未重開（12:00 趟讀到 12/21：0 曝光）"
+   }
   }
  },
  "gate": {
@@ -293,6 +316,12 @@
    "yt_comments": "Studio 內容清單留言數與昨天相同（-58uPb_j7B8 2、oX1TOsTBmTs 4），無新留言",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查（Search Console 資料到 12/21 全站 0 曝光）",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-23 15:00": {
+   "yt_comments": "內容清單留言數不變（-58uPb_j7B8 2、oX1TOsTBmTs 4），無新留言",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -640,6 +669,129 @@
     ]
    },
    "music_check": "12/23 12:3x 編輯器音軌整段有波形＝音樂已在；公開頁未顯示歌名"
+  },
+  {
+   "bg": "B",
+   "views_24h": null,
+   "views_7d": null,
+   "d": "2026-12-23",
+   "slot": 12,
+   "id": "IfULFtdTjaw",
+   "url": "https://youtube.com/shorts/IfULFtdTjaw",
+   "line": "①錯置比",
+   "topic": "台南 86,164 戶租補 − 83,353 間低用電住宅＝差 2,811 戶（0.97）；高雄多 4,771 間；台南＋高雄多 1,960 間",
+   "title": "台南空屋率六都最高，還不夠分？一戶分一間差 2,811 戶 #台南 #空屋 #shorts",
+   "status": "公開（2026-12-23 15:2x 台北）",
+   "style_note": "B 深色地圖（12:00 趟的檔案被工作區清掉，15:00 趟依 queue 題目與官方數字重做）；痛點大字→數字卡→結論卡→CTA「點頭像，首頁有連結」",
+   "tags": [
+    "台南空屋",
+    "台南租金補貼",
+    "空屋率",
+    "租金補貼",
+    "台灣房價"
+   ],
+   "music": "Final Boss（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」；下一趟重開編輯器驗收",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "miss": [
+     {
+      "n": 6,
+      "why": "音樂待下一趟驗收"
+     },
+     {
+      "n": 7,
+      "why": "發片後停留互動未做"
+     }
+    ]
+   }
+  },
+  {
+   "bg": "B",
+   "views_24h": null,
+   "views_7d": null,
+   "d": "2026-12-23",
+   "slot": 18,
+   "id": "Ei6WUSG3N2s",
+   "url": "https://youtube.com/shorts/Ei6WUSG3N2s",
+   "line": "②月薪÷房貸（行業）",
+   "topic": "980 萬房貸一年 38.9 萬：教育業年薪中位數 41.5 萬占 94%、金融保險業 114.3 萬占 34%",
+   "title": "教育業年薪中位數 41.5 萬，980 萬房貸要繳 94%？ #房貸 #薪水 #shorts",
+   "status": "已排程 2026-12-23 18:00 公開",
+   "style_note": "B 深色地圖（12:00 趟的檔案被工作區清掉，15:00 趟依 queue 題目與官方數字重做）；痛點大字→數字卡→結論卡→CTA「點頭像，首頁有連結」",
+   "tags": [
+    "房貸試算",
+    "年薪中位數",
+    "教育業薪水",
+    "行業薪資",
+    "台灣房價"
+   ],
+   "music": "Universal（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」；下一趟重開編輯器驗收",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "miss": [
+     {
+      "n": 6,
+      "why": "音樂待下一趟驗收"
+     },
+     {
+      "n": 7,
+      "why": "發片後停留互動未做"
+     }
+    ]
+   }
+  },
+  {
+   "bg": "B",
+   "views_24h": null,
+   "views_7d": null,
+   "d": "2026-12-23",
+   "slot": 21,
+   "id": "WNPRhyUf28c",
+   "url": "https://youtube.com/shorts/WNPRhyUf28c",
+   "line": "③囤房稅政策",
+   "topic": "財政部 115 年期：出租房屋 40.9 萬件（+6 萬、+17.1%）；非自住其他住家用 111.7 萬件（−2 萬、−1.8%）",
+   "title": "囤房稅 2.0 有用嗎？出租多 6 萬件，閒置只少 2 萬 #囤房稅 #空屋 #shorts",
+   "status": "已排程 2026-12-23 21:00 公開",
+   "style_note": "B 深色地圖（12:00 趟的檔案被工作區清掉，15:00 趟依 queue 題目與官方數字重做）；痛點大字→數字卡→結論卡→CTA「點頭像，首頁有連結」",
+   "tags": [
+    "囤房稅",
+    "囤房稅2.0",
+    "空屋",
+    "出租房屋",
+    "台灣房價"
+   ],
+   "music": "Event Departure（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」；下一趟重開編輯器驗收",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "miss": [
+     {
+      "n": 6,
+      "why": "音樂待下一趟驗收"
+     },
+     {
+      "n": 7,
+      "why": "發片後停留互動未做"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -1002,6 +1154,27 @@
    "song": "Somewhere Fuse",
    "style": "electronic",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-23",
+   "video": "IfULFtdTjaw",
+   "song": "Final Boss",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-23",
+   "video": "Ei6WUSG3N2s",
+   "song": "Universal",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-23",
+   "video": "WNPRhyUf28c",
+   "song": "Event Departure",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
@@ -1011,10 +1184,11 @@
   "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
-  "12/23 三支 Shorts 待上傳（每日上傳上限）：{\"d\": \"2026-12-23\", \"status\": \"待上傳：12:1x 上傳第 1 支時 Studio 顯示「已達每日上傳數量上限」（24 小時滾動，12/22 三支約 14:00–14:50 上傳），發布鈕無法按、未留下草稿\", \"files\": [{\"file\": \"/home/claude/homego_tn.mp4\", \"slot_plan\": \"第 1 支（公開）\", \"bg\": \"B\", \"line\": \"①錯置比\", \"title\": \"台南空屋率六都最高，還不夠分？一戶分一間差 2,811 戶 #台南 #空屋 #shorts\", \"article\": \"tainan-empty-homes.html\"}, {\"file\": \"/home/claude/homego_edu.mp4\", \"slot_plan\": \"18:00\", \"bg\": \"B\", \"line\": \"②月薪÷房貸（行業）\", \"title\": \"教育業年薪中位數 41.5 萬，980 萬房貸要繳 94%？ #房貸 #薪水 #shorts\", \"note\": \"金融保險業 114.3 萬只要 34%\"}, {\"file\": \"/home/claude/homego_tax.mp4\", \"slot_plan\": \"21:00\", \"bg\": \"B\", \"line\": \"③囤房稅政策\", \"title\": \"囤房稅 2.0 有用嗎？出租多 6 萬件，閒置只少 2 萬 #囤房稅 #空屋 #shorts\", \"src\": \"https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0a4eda97480144648fa6f9a884437348\"}], \"gen\": \"影片範本在 /home/claude/vid（t.html＋cfg.py＋rec.js）；工作區被清掉時照 cfg.py 內容重做\"}",
+  "12/23 三支 Shorts 音樂驗收：IfULFtdTjaw（Final Boss）、Ei6WUSG3N2s（Universal，18:00 公開後）、WNPRhyUf28c（Event Departure，21:00 公開後）重開編輯器看音軌",
   "回覆 2 則留言（等使用者同意草稿）",
   "12/23 12:30 後讀 b9pBZ_gsP2s；12/24 讀 w5J5kGzNNVE；12/24 22:00 讀 12/21 三支的 bgtest（含 slot 比較）",
-  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）"
+  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）",
+  "上傳上限：未電話驗證頻道 24 小時 3 支；今天 3 支在 15:1x–15:2x 上傳，12/24 第 1 支要在 15:30 後上傳（12:00 趟先做好片放 queue，15:00 趟上傳）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -1120,6 +1294,18 @@
     "bgtest：b9pBZ_gsP2s 續看 60.4%、平均觀看 81%、1,992 次"
    ],
    "missing": "3 支 Shorts（B 背景）已做好，Studio 顯示已達每日上傳數量上限，未上傳；15:00 那趟再試，仍不行就 12/24"
+  },
+  "2026-12-23 15:00": {
+   "ran_at": "2026-12-23 15:09–15:25 台北",
+   "result": "補完：12/23 三支 Shorts 已上傳",
+   "done": [
+    "工作區被清掉，3 支 B 背景 Shorts 依 queue 題目重做（Playwright＋ffmpeg）",
+    "IfULFtdTjaw 公開、Ei6WUSG3N2s 排 18:00、WNPRhyUf28c 排 21:00；上傳前內容清單確認無重複",
+    "3 支音樂已送出：Final Boss、Universal、Event Departure（看到處理中）",
+    "薪資地圖 n=0",
+    "Chrome 從 Power Go Indonesia 切到 Home Go（未切回）"
+   ],
+   "missing": "音樂驗收待下一趟；18:00、21:00 兩支公開待確認"
   }
  },
  "log": [
@@ -1204,6 +1390,15 @@
     "Search Console 網址審查：在審查頁頂端搜尋框再輸入不會換頁，要回概述頁再輸入"
    ],
    "fix": "12/22 G 背景三支 22 小時：12 點 1,289、18 點 313、21 點 496；12/21 B 三支 1,219–1,697。薪資線（④②）兩支都低，今天回到①錯置比＋B；每日 3 支會撞上傳上限，建議每天第 1 支改在 15:00 後上傳或錯開"
+  },
+  {
+   "d": "2026-12-23 15:00",
+   "done": "見 run",
+   "stuck": [
+    "/home/claude 的影片檔與範本在新工作區不見了（queue 寫的路徑失效），重做 3 支",
+    "Chrome 的 YouTube 在 Power Go Indonesia 頻道，用 /account 頁點 Home Go 切換"
+   ],
+   "fix": "影片做完後也要把 mp4 傳一份到 repo ops/（像一人一本），工作區清掉時不用重做；生成器 mk.py 放 ops/vid/"
   }
  ],
  "bgtest": [
@@ -1365,6 +1560,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-23T04:09:51.932Z",
+   "new": 0
+  },
+  "2026-12-23 15:00": {
+   "asof": "2026-12-23 15:21 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-23T07:21:32.566Z",
    "new": 0
   }
  }
