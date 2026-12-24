@@ -292,7 +292,8 @@
     "indexed": 2,
     "index_report_asof": "2026-12-21"
    },
-   "site_visits": "未檢查（本趟未讀計數後端）"
+   "site_visits": "未檢查（本趟未讀計數後端）",
+   "k8_1615": 463
   }
  },
  "gate": {
@@ -361,6 +362,12 @@
    "yt_comments": "內容清單留言數不變（-58uPb_j7B8 2、oX1TOsTBmTs 4），無新留言",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查（Search Console 資料到 12/22 全站 0 曝光）",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-24 15:00": {
+   "yt_comments": "未檢查（內建瀏覽器 YouTube 在別的頻道，頻道清單頁載入不出來，切不到 Home Go）",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -851,20 +858,17 @@
     "台灣薪水",
     "房貸試算"
    ],
-   "music": "Above and Beyond（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」；下一趟驗收",
+   "music": "Above and Beyond（YouTube 音樂庫）；12/24 15:00 驗收：公開觀看頁音軌有聲（原檔無聲，WebAudio 峰值 0.72）＝音樂已在；Studio 歌名未看（切不到頻道）",
    "check7": {
     "ok": [
      1,
      2,
      3,
      4,
-     5
+     5,
+     6
     ],
     "miss": [
-     {
-      "n": 6,
-      "why": "音樂待下一趟驗收"
-     },
      {
       "n": 7,
       "why": "發片後停留互動未做"
@@ -872,7 +876,8 @@
     ]
    },
    "file": "ops/homego_age.mp4",
-   "gen": "ops/vid/mkg.py"
+   "gen": "ops/vid/mkg.py",
+   "views_1224_1615": 463
   }
  ],
  "articles": [
@@ -1272,7 +1277,7 @@
   "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
-  "K8ejoab4tVs 音樂驗收（Above and Beyond）",
+  "12/25 12:00 開頭：先切回 Home Go 頻道（內建瀏覽器停在 Cari Anomali／Siapa Salah），讀 12/21 三支 bgtest＋留言",
   "12/24 22:00 後讀 12/21 三支（DC4W31Pff1E、-58uPb_j7B8、dSbrBxXAGMw）bgtest",
   "12/25 22:00 後讀 12/22 G 三支 bgtest",
   "12/27 讀 K8ejoab4tVs bgtest",
@@ -1410,6 +1415,16 @@
     "改善：annual-salary-median.html 加 #age 錨點"
    ],
    "missing": "音樂驗收待下一趟；造訪計數本趟未讀"
+  },
+  "2026-12-24 15:00": {
+   "ran_at": "2026-12-24 16:10–16:20 台北",
+   "result": "成功（今日 1 支已公開、音樂已驗收；不補做）",
+   "done": [
+    "K8ejoab4tVs 公開、463 觀看、音軌有聲",
+    "薪資地圖 n=0",
+    "SEO（B）：全站 0 曝光，不改頁"
+   ],
+   "missing": "YT 留言、12/21 bgtest 未讀（Studio 切不到 Home Go）"
   }
  },
  "log": [
@@ -1512,6 +1527,14 @@
     "GitHub API 本 session 未開放 repo，改用瀏覽器上傳"
    ],
    "fix": "從 12/24 起每天 1 支：①→②→③→④ 輪流，明天輪到 ①（單日 B）"
+  },
+  {
+   "d": "2026-12-24 15:00",
+   "done": "見 run",
+   "stuck": [
+    "內建瀏覽器 YouTube 在別的頻道，/account 的頻道清單一直載入中，Studio 直連 Home Go 回 403"
+   ],
+   "fix": "改用公開觀看頁＋WebAudio（不接喇叭）驗音軌；頻道切換留到下一趟"
   }
  ],
  "bgtest": [
@@ -1715,6 +1738,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-24T04:10:34.138Z",
+   "new": 0
+  },
+  "2026-12-24 15:00": {
+   "asof": "2026-12-24 16:15 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-24T08:15:30.518Z",
    "new": 0
   }
  },
