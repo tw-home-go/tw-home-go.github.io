@@ -260,6 +260,39 @@
    "sc": {
     "note": "本趟未重開（12:00 趟讀到 12/21：0 曝光）"
    }
+  },
+  "2026-12-24": {
+   "asof": "2026-12-24 12:15 台北",
+   "subs": 4,
+   "videos_now": {
+    "WNPRhyUf28c": 891,
+    "Ei6WUSG3N2s": 518,
+    "IfULFtdTjaw": 1733,
+    "c3sPLKDu-SI": 623,
+    "SMi3F2Sdkj8": 417,
+    "FqVZoBlUTYQ": 1432,
+    "dSbrBxXAGMw": 1750,
+    "-58uPb_j7B8": 1666,
+    "DC4W31Pff1E": 1226,
+    "w5J5kGzNNVE": 1842,
+    "b9pBZ_gsP2s": 1969,
+    "ga9E2vP9xTA": 251,
+    "oX1TOsTBmTs": 1647,
+    "K8ejoab4tVs": 0
+   },
+   "yt_total_content_list": 15965,
+   "top_video": {
+    "id": "b9pBZ_gsP2s",
+    "views": 1969
+   },
+   "sc": {
+    "asof": "2026-12-22",
+    "impr": 0,
+    "clicks": 0,
+    "indexed": 2,
+    "index_report_asof": "2026-12-21"
+   },
+   "site_visits": "未檢查（本趟未讀計數後端）"
   }
  },
  "gate": {
@@ -322,6 +355,12 @@
    "yt_comments": "內容清單留言數不變（-58uPb_j7B8 2、oX1TOsTBmTs 4），無新留言",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-24 12:00": {
+   "yt_comments": "內容清單留言數不變（-58uPb_j7B8 2、oX1TOsTBmTs 4），無新留言",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查（Search Console 資料到 12/22 全站 0 曝光）",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -792,6 +831,48 @@
      }
     ]
    }
+  },
+  {
+   "bg": "G",
+   "views_24h": null,
+   "views_7d": null,
+   "d": "2026-12-24",
+   "slot": 12,
+   "id": "K8ejoab4tVs",
+   "url": "https://youtube.com/shorts/K8ejoab4tVs",
+   "line": "④年薪中位數（年齡）",
+   "topic": "年齡別全年總薪資中位數：25–29 歲 55.3 萬、40–49 歲 66 萬（最高），差 10.7 萬；980 萬房貸一年 38.9 萬占 70%／59%",
+   "title": "工作 20 年，年薪只多 10.7 萬？25–29 歲 55.3 萬、40–49 歲 66 萬 #年薪 #薪水 #shorts",
+   "status": "已公開 2026-12-24 12:1x",
+   "style_note": "G 分屏（左亮窗公寓、右空房；中間黃線），第 0 秒就有兩個大數字；中段暗化顯示 6 個年齡長條；房貸占比；CTA「點頭像，首頁有連結」",
+   "tags": [
+    "年薪中位數",
+    "薪資中位數",
+    "台灣薪水",
+    "房貸試算"
+   ],
+   "music": "Above and Beyond（YouTube 音樂庫）已送出，看到「編輯的影片正在處理中」；下一趟驗收",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "miss": [
+     {
+      "n": 6,
+      "why": "音樂待下一趟驗收"
+     },
+     {
+      "n": 7,
+      "why": "發片後停留互動未做"
+     }
+    ]
+   },
+   "file": "ops/homego_age.mp4",
+   "gen": "ops/vid/mkg.py"
   }
  ],
  "articles": [
@@ -1175,6 +1256,13 @@
    "song": "Event Departure",
    "style": "electronic",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-24",
+   "video": "K8ejoab4tVs",
+   "song": "Above and Beyond",
+   "style": "electronic/upbeat",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
@@ -1184,11 +1272,13 @@
   "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
-  "12/23 三支 Shorts 音樂驗收：IfULFtdTjaw（Final Boss）、Ei6WUSG3N2s（Universal，18:00 公開後）、WNPRhyUf28c（Event Departure，21:00 公開後）重開編輯器看音軌",
-  "回覆 2 則留言（等使用者同意草稿）",
-  "12/23 12:30 後讀 b9pBZ_gsP2s；12/24 讀 w5J5kGzNNVE；12/24 22:00 讀 12/21 三支的 bgtest（含 slot 比較）",
-  "考慮加試算使用次數計數（需 Apps Script 白名單加站名，例 homego-calc，結構性改動先問創辦人）",
-  "上傳上限：未電話驗證頻道 24 小時 3 支；今天 3 支在 15:1x–15:2x 上傳，12/24 第 1 支要在 15:30 後上傳（12:00 趟先做好片放 queue，15:00 趟上傳）"
+  "K8ejoab4tVs 音樂驗收（Above and Beyond）",
+  "12/24 22:00 後讀 12/21 三支（DC4W31Pff1E、-58uPb_j7B8、dSbrBxXAGMw）bgtest",
+  "12/25 22:00 後讀 12/22 G 三支 bgtest",
+  "12/27 讀 K8ejoab4tVs bgtest",
+  "SEO B：等 Search Console 出現曝光再挑頁改；要求建立索引照 RULES 第四十節等㗊品送完",
+  "考慮加試算使用次數計數（結構性改動先問創辦人）",
+  "回覆 2 則留言（等使用者同意草稿）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -1306,6 +1396,20 @@
     "Chrome 從 Power Go Indonesia 切到 Home Go（未切回）"
    ],
    "missing": "音樂驗收待下一趟；18:00、21:00 兩支公開待確認"
+  },
+  "2026-12-24 12:00": {
+   "ran_at": "2026-12-24 12:09–12:30 台北",
+   "result": "成功（1 支 Short 已公開＋音樂已送出）",
+   "done": [
+    "互動：YT 無新留言、薪資地圖 n=0",
+    "數字：內容清單合計 15965、最高單片 b9pBZ_gsP2s 1,969、訂閱 4；SC 到 12/22 0 曝光、已編入 2 頁",
+    "Short K8ejoab4tVs（④年薪中位數・年齡，背景 G）公開＋Above and Beyond",
+    "12/23 三支音樂驗收：都有波形",
+    "bgtest w5J5kGzNNVE：續看 58.6%、1,860",
+    "SEO（B）：全站 0 曝光，照第三十八節 1③ 不改頁",
+    "改善：annual-salary-median.html 加 #age 錨點"
+   ],
+   "missing": "音樂驗收待下一趟；造訪計數本趟未讀"
   }
  },
  "log": [
@@ -1399,6 +1503,15 @@
     "Chrome 的 YouTube 在 Power Go Indonesia 頻道，用 /account 頁點 Home Go 切換"
    ],
    "fix": "影片做完後也要把 mp4 傳一份到 repo ops/（像一人一本），工作區清掉時不用重做；生成器 mk.py 放 ops/vid/"
+  },
+  {
+   "d": "2026-12-24 12:00",
+   "done": "見 run",
+   "stuck": [
+    "內建瀏覽器與 Chrome 的 YouTube 都在別的頻道（Chrome 在 Power Go Indonesia），已切到 Home Go，未切回",
+    "GitHub API 本 session 未開放 repo，改用瀏覽器上傳"
+   ],
+   "fix": "從 12/24 起每天 1 支：①→②→③→④ 輪流，明天輪到 ①（單日 B）"
   }
  ],
  "bgtest": [
@@ -1418,11 +1531,13 @@
    "d": "2026-12-21",
    "v": "w5J5kGzNNVE",
    "type": "B",
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-24 02:00"
+   "shown": "未讀到",
+   "chose": 58.6,
+   "avgpct": "未讀到",
+   "views": 1860,
+   "read_after": "2026-12-24 02:00",
+   "read_at": "2026-12-24 12:17",
+   "note": "成效洞察：續看觀眾比率 58.6%、Shorts 推薦內容 97%"
   },
   {
    "d": "2026-12-21",
@@ -1489,6 +1604,17 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-25 22:00"
+  },
+  {
+   "d": "2026-12-24",
+   "v": "K8ejoab4tVs",
+   "type": "G",
+   "slot": 12,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-27 12:30"
   }
  ],
  "improvements": [
@@ -1511,6 +1637,11 @@
    "d": "2026-12-22",
    "what": "首頁薪資對照那一行加「各縣市排名 →」連到新文章 annual-salary-median.html；追蹤頁 2-3 加房貸占年薪紀錄（data.js?v=1222）",
    "why": "YT 48 小時 6,709 觀看、網站 12/21 只 11 人；選完縣市行業的人多一個能比較、能分享的頁面"
+  },
+  {
+   "d": "2026-12-24",
+   "what": "annual-salary-median.html 年齡段落加錨點 #age，今天影片說明欄直接連到年齡表",
+   "why": "YT 累計 1.6 萬觀看、網站一天約 10 人；看年齡影片的人點連結直接落在年齡那一段，不用往下找"
   }
  ],
  "salary": {
@@ -1573,6 +1704,20 @@
    "age": {},
    "src_at": "2026-12-23T07:21:32.566Z",
    "new": 0
+  },
+  "2026-12-24 12:00": {
+   "asof": "2026-12-24 12:10 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-24T04:10:34.138Z",
+   "new": 0
   }
- }
+ },
+ "seo_edits": [],
+ "next_line": "①"
 }
