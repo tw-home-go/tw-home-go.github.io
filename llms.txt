@@ -14,7 +14,7 @@
 
 資料來源：內政部低度使用（用電）住宅統計（2025 下半年）、行政院租金補貼核定戶數（114 年）、主計總處薪資統計、財政部房屋稅統計。
 
-- [張原賓](https://tw-home-go.github.io/author.html): 台灣住得起嗎 Home Go的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+- [Bin Chang](https://tw-home-go.github.io/author.html): Who edits this site, how the content is checked, and how to report an error.
 
 ## Related sites (same editor)
 - [租屋供給地圖](https://fix-map.github.io/): 社宅、包租代管與修繕師傅
