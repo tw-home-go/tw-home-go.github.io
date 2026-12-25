@@ -420,6 +420,12 @@
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查（Search Console 全站 0 曝光）",
    "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-25 15:00": {
+   "yt_comments": "未檢查（12:00 趟 0 則未回覆，本趟未開 Studio）",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆"
   }
  },
  "shorts": [
@@ -1510,6 +1516,16 @@
     "SEO（B）：首頁頁尾加 6 篇文章靜態連結（taichung 未被 Google 發現）"
    ],
    "missing": "taichung 要求建立索引見回報"
+  },
+  "2026-12-25 15:00": {
+   "ran_at": "2026-12-25 15:25–15:35 台北",
+   "result": "12:00 已成功，不補做",
+   "done": [
+    "薪資地圖 n=0",
+    "bl9hQy5tR-M 仍為排定 20:00（音樂 12:15 已驗波形）",
+    "SEO（B）：本週已改 1 頁，不再改"
+   ],
+   "missing": "bl9hQy5tR-M 公開待 12/26 確認；taichung-empty-homes 要求建立索引待創辦人／下一趟"
   }
  },
  "log": [
@@ -1628,6 +1644,14 @@
     "Studio 不帶 authuser 開 Home Go 回 403；idforbin 的 channel_switcher 點了沒切成，改用 Studio 右上頭像→切換帳戶→idforbin 下的 Home Go 才成功"
    ],
    "fix": "以後一律 studio.youtube.com/?authuser=1 → 頭像 → 切換帳戶 → 選 idforbin 底下的 Home Go，再確認 #entity-name"
+  },
+  {
+   "d": "2026-12-25 15:00",
+   "done": "見 run",
+   "stuck": [
+    "sandbox 的 GH_TOKEN 無效，改用內建瀏覽器上傳頁"
+   ],
+   "fix": "無"
   }
  ],
  "bgtest": [
@@ -1869,6 +1893,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-25T04:10:46.707Z",
+   "new": 0
+  },
+  "2026-12-25 15:00": {
+   "asof": "2026-12-25 15:25 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-25T07:25:49.785Z",
    "new": 0
   }
  },
