@@ -294,6 +294,51 @@
    },
    "site_visits": "未檢查（本趟未讀計數後端）",
    "k8_1615": 463
+  },
+  "2026-12-25": {
+   "asof": "2026-12-25 12:20 台北",
+   "subs": 5,
+   "videos_now": {
+    "bl9hQy5tR-M": "已排定 20:00",
+    "K8ejoab4tVs": 1155,
+    "WNPRhyUf28c": 1069,
+    "Ei6WUSG3N2s": 604,
+    "IfULFtdTjaw": 2111,
+    "c3sPLKDu-SI": 661,
+    "SMi3F2Sdkj8": 436,
+    "FqVZoBlUTYQ": 1484,
+    "dSbrBxXAGMw": 1771,
+    "-58uPb_j7B8": 1679,
+    "DC4W31Pff1E": 1231,
+    "w5J5kGzNNVE": 1866,
+    "b9pBZ_gsP2s": 1968,
+    "ga9E2vP9xTA": 251,
+    "oX1TOsTBmTs": 1647
+   },
+   "yt_total_content_list": 17933,
+   "top_video": {
+    "id": "IfULFtdTjaw",
+    "views": 2111
+   },
+   "sc": {
+    "asof": "2026-12-22",
+    "impr": 0,
+    "clicks": 0,
+    "indexed": 4,
+    "src": "SEO 官方資料試算表（RULES 第四十五節）",
+    "sitemap": "等待中，上次讀取 從未"
+   },
+   "site_visits": {
+    "2026-12-19": 9,
+    "2026-12-20": 12,
+    "2026-12-21": 11,
+    "2026-12-22": 10,
+    "2026-12-23": 18,
+    "2026-12-24": 4,
+    "2026-12-25": "1（至 12:10）"
+   },
+   "site_7d": 75,
+   "channel_account": "idforbin（authuser=1）"
   }
  },
  "gate": {
@@ -368,6 +413,12 @@
    "yt_comments": "未檢查（內建瀏覽器 YouTube 在別的頻道，頻道清單頁載入不出來，切不到 Home Go）",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-25 12:00": {
+   "yt_comments": "0 則未回覆（Studio 留言收件匣，idforbin 帳號）；-58uPb_j7B8 顯示 2 則（含已回覆）",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查（Search Console 全站 0 曝光）",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -878,6 +929,21 @@
    "file": "ops/homego_age.mp4",
    "gen": "ops/vid/mkg.py",
    "views_1224_1615": 463
+  },
+  {
+   "bg": "B",
+   "d": "2026-12-25",
+   "slot": 20,
+   "id": "bl9hQy5tR-M",
+   "url": "https://youtube.com/shorts/bl9hQy5tR-M",
+   "line": "①錯置比",
+   "topic": "台中差 114,041 戶 vs 彰化低用電住宅 47,159 間、租補 18,481 戶",
+   "title": "台中空屋不夠分，隔壁彰化多 2.9 萬間？搬過去就好了嗎 #台中 #彰化 #shorts",
+   "status": "已排定 2026-12-25 20:00 公開（審片已確認，RULES 第四十三節）",
+   "music": "India Fuse（停在 8.9 秒）；12/25 12:15 編輯器音訊列 0–8.9 秒有波形",
+   "s5": true,
+   "hero": "hero/homego_hero.js.txt",
+   "made_by": "12/25 對話（審片），每日排程不另做"
   }
  ],
  "articles": [
@@ -1268,6 +1334,13 @@
    "song": "Above and Beyond",
    "style": "electronic/upbeat",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-25",
+   "video": "bl9hQy5tR-M",
+   "song": "India Fuse",
+   "style": "world/upbeat",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
@@ -1277,13 +1350,13 @@
   "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
-  "12/25 12:00 開頭：先切回 Home Go 頻道（內建瀏覽器停在 Cari Anomali／Siapa Salah），讀 12/21 三支 bgtest＋留言",
-  "12/24 22:00 後讀 12/21 三支（DC4W31Pff1E、-58uPb_j7B8、dSbrBxXAGMw）bgtest",
-  "12/25 22:00 後讀 12/22 G 三支 bgtest",
+  "12/25 22:00 後讀 12/22 G 三支（FqVZoBlUTYQ、SMi3F2Sdkj8、c3sPLKDu-SI）bgtest",
+  "12/26 確認 bl9hQy5tR-M 已公開、音軌有聲",
   "12/27 讀 K8ejoab4tVs bgtest",
-  "SEO B：等 Search Console 出現曝光再挑頁改；要求建立索引照 RULES 第四十節等㗊品送完",
-  "考慮加試算使用次數計數（結構性改動先問創辦人）",
-  "回覆 2 則留言（等使用者同意草稿）"
+  "12/28 照 RULES 第二十三節判定 B／G",
+  "SEO B：本週（12/21–12/27）已改 1 頁（12/25 首頁頁尾連結），14 天鎖到 2027-01-08；12/26–27 可再改 1 頁（看 taipei／tainan 為什麼已檢索未編入）",
+  "舊風格庫存 ops/queue/20261223_edu.mp4、_tax、_tn 不照發，12/26 起改成 5 件事新風格再發",
+  "考慮加試算使用次數計數（結構性改動先問創辦人）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -1425,6 +1498,18 @@
     "SEO（B）：全站 0 曝光，不改頁"
    ],
    "missing": "YT 留言、12/21 bgtest 未讀（Studio 切不到 Home Go）"
+  },
+  "2026-12-25 12:00": {
+   "ran_at": "2026-12-25 12:09–12:40 台北",
+   "result": "成功（今日 1 支＝審片已確認的 bl9hQy5tR-M，排 20:00；不另做）",
+   "done": [
+    "互動：YT 0 則未回覆、薪資地圖 n=0",
+    "數字：內容清單合計 17,933、最高單片 IfULFtdTjaw 2,111、訂閱 5；SC（官方試算表）到 12/22 0 曝光、已編入 4 頁；造訪 7 天 75",
+    "影片 bl9hQy5tR-M ①錯置比・背景 B・India Fuse 波形 0–8.9 秒確認、已排定 20:00",
+    "bgtest 12/21 三支已讀",
+    "SEO（B）：首頁頁尾加 6 篇文章靜態連結（taichung 未被 Google 發現）"
+   ],
+   "missing": "taichung 要求建立索引見回報"
   }
  },
  "log": [
@@ -1535,6 +1620,14 @@
     "內建瀏覽器 YouTube 在別的頻道，/account 的頻道清單一直載入中，Studio 直連 Home Go 回 403"
    ],
    "fix": "改用公開觀看頁＋WebAudio（不接喇叭）驗音軌；頻道切換留到下一趟"
+  },
+  {
+   "d": "2026-12-25 12:00",
+   "done": "見 run",
+   "stuck": [
+    "Studio 不帶 authuser 開 Home Go 回 403；idforbin 的 channel_switcher 點了沒切成，改用 Studio 右上頭像→切換帳戶→idforbin 下的 Home Go 才成功"
+   ],
+   "fix": "以後一律 studio.youtube.com/?authuser=1 → 頭像 → 切換帳戶 → 選 idforbin 底下的 Home Go，再確認 #entity-name"
   }
  ],
  "bgtest": [
@@ -1567,33 +1660,36 @@
    "v": "DC4W31Pff1E",
    "type": "B",
    "slot": 12,
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-24 22:00"
+   "shown": "未讀到（成效洞察只有續看比率）",
+   "chose": 52.4,
+   "avgpct": "約 47",
+   "views": 1231,
+   "read_after": "2026-12-24 22:00",
+   "read_at": "2026-12-25 12:16"
   },
   {
    "d": "2026-12-21",
    "v": "-58uPb_j7B8",
    "type": "B",
    "slot": 18,
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-24 22:00"
+   "shown": "未讀到（成效洞察只有續看比率）",
+   "chose": 57.1,
+   "avgpct": "約 49",
+   "views": 1680,
+   "read_after": "2026-12-24 22:00",
+   "read_at": "2026-12-25 12:18"
   },
   {
    "d": "2026-12-21",
    "v": "dSbrBxXAGMw",
    "type": "B",
    "slot": 21,
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-24 22:00"
+   "shown": "未讀到（成效洞察只有續看比率）",
+   "chose": 51.2,
+   "avgpct": "約 43",
+   "views": 1773,
+   "read_after": "2026-12-24 22:00",
+   "read_at": "2026-12-25 12:19"
   },
   {
    "d": "2026-12-22",
@@ -1638,6 +1734,17 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-27 12:30"
+  },
+  {
+   "d": "2026-12-25",
+   "v": "bl9hQy5tR-M",
+   "type": "B",
+   "slot": 20,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-28 20:00"
   }
  ],
  "improvements": [
@@ -1751,8 +1858,28 @@
    "age": {},
    "src_at": "2026-12-24T08:15:30.518Z",
    "new": 0
+  },
+  "2026-12-25 12:00": {
+   "asof": "2026-12-25 12:10 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-25T04:10:46.707Z",
+   "new": 0
   }
  },
- "seo_edits": [],
- "next_line": "①"
+ "seo_edits": [
+  {
+   "d": "2026-12-25",
+   "url": "https://tw-home-go.github.io/",
+   "w": "首頁頁尾加 6 篇文章的靜態連結（原本只有地圖點縣市時由程式產生）；起因：taichung-empty-homes 在 Search Console 是「Google 無法辨識的網址」、sitemap 從未讀取",
+   "b": "首頁已編入；全站 28 天曝光 0、點擊 0（資料到 12/22）；taichung 未被發現、taipei／tainan 已檢索未編入",
+   "due": "2027-01-08"
+  }
+ ],
+ "next_line": "②"
 }
