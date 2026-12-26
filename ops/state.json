@@ -353,7 +353,11 @@
     "K8ejoab4tVs": 1182,
     "WNPRhyUf28c": 1182,
     "Ei6WUSG3N2s": 631,
-    "IfULFtdTjaw": 2127
+    "IfULFtdTjaw": 2127,
+    "Ea4tg1ImsUA": 1001,
+    "FqVZoBlUTYQ": 1508,
+    "SMi3F2Sdkj8": 444,
+    "c3sPLKDu-SI": 672
    },
    "sc": {
     "asof": "2026-12-23",
@@ -363,8 +367,14 @@
     "sitemap": "等待中，上次讀取 從未",
     "src": "SEO 官方資料試算表"
    },
-   "site_visits": "未讀",
-   "channel_account": "idforbin（authuser=1）"
+   "site_visits": {
+    "2026-12-24": 4,
+    "2026-12-25": 4,
+    "2026-12-26": "2（至 23:25）"
+   },
+   "channel_account": "idforbin（authuser=1）",
+   "site_7d": 63,
+   "subs_switcher": 7
   }
  },
  "gate": {
@@ -457,6 +467,12 @@
    "yt_comments": "0 則未回覆（Studio 留言收件匣，idforbin）",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查（Search Console 全站 0 曝光）",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-26 15:00": {
+   "yt_comments": "未檢查（12:00 趟 0 則未回覆）",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -1000,7 +1016,7 @@
     "房貸三成",
     "台灣房價"
    ],
-   "music": "Arp Bounce（YouTube 音樂庫），尾端拖到約 8.7 秒，已送出、看到「編輯的影片正在處理中」；15:00 趟重開編輯器驗收",
+   "music": "Arp Bounce：12:00 趟送出後 15:00 趟（23:30 台北）編輯器只見單一波形、無歌名條，判定未存到，重新加入 Arp Bounce、拖到約 8.7 秒、確認變更，看到「編輯的影片正在處理中」；注意：若 12:00 那次其實已套用，等於疊加同一首（無害）。以後驗收改用公開觀看頁 WebAudio，不靠歌名條",
    "s5": true,
    "five": {
     "hero": "金色小房子 hero/homego_hero.js.txt",
@@ -1028,7 +1044,9 @@
    },
    "file": "ops/homego_2x_salary_1226.mp4",
    "gen": "artifact df2d4ca3 hero/hg11.html.txt（r_v2.py＋snd.py）",
-   "made_by": "12/26 每日排程"
+   "made_by": "12/26 每日排程",
+   "views_1226_2330": 1001,
+   "retain_1226": 49.9
   }
  ],
  "articles": [
@@ -1442,14 +1460,12 @@
   "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
-  "12/25 22:00 後讀 12/22 G 三支（FqVZoBlUTYQ、SMi3F2Sdkj8、c3sPLKDu-SI）bgtest",
-  "12/26 確認 bl9hQy5tR-M 已公開、音軌有聲",
+  "12/27：Ea4tg1ImsUA 用公開觀看頁 WebAudio 驗 Arp Bounce（12/26 23:30 重加）",
   "12/27 讀 K8ejoab4tVs bgtest",
   "12/28 照 RULES 第二十三節判定 B／G",
   "SEO B：本週（12/21–12/27）已改 1 頁；12/26 全站仍 0 曝光，依第三十八節 1① 只要求索引（taichung 已送），不改頁；tainan／taipei 已檢索未編入，等收錄",
   "舊風格庫存 ops/queue/20261223_edu.mp4、_tax、_tn 不照發，12/26 起改成 5 件事新風格再發",
-  "考慮加試算使用次數計數（結構性改動先問創辦人）",
-  "15:00：重開 Ea4tg1ImsUA 編輯器驗收 Arp Bounce（0–8.7 秒）"
+  "考慮加試算使用次數計數（結構性改動先問創辦人）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -1624,6 +1640,20 @@
     "SEO（B）：全站 0 曝光、不改頁；taichung-empty-homes 已要求建立索引（首頁已有要求，不重送）"
    ],
    "missing": "音樂驗收、造訪計數待 15:00"
+  },
+  "2026-12-26 15:00": {
+   "ran_at": "2026-12-26 23:24–23:40 台北（15:00 排程延後執行）",
+   "result": "12:00 已成功；補驗音樂（重加 Arp Bounce）、補讀造訪與 bgtest",
+   "done": [
+    "Ea4tg1ImsUA 已公開、1,001 次、續看 49.9%",
+    "音樂：編輯器無歌名條→重新加入 Arp Bounce（0–8.7 秒），處理中",
+    "bl9hQy5tR-M 已公開（13:25 時 1,574 次）",
+    "薪資地圖 n=0",
+    "造訪 12/24 4、12/25 4、12/26 2（至 23:25）",
+    "bgtest 12/22 G 三支已讀：續看 57.3／52.7／47.4%",
+    "SEO（B）：本週已改 1 頁、全站 0 曝光，不再改"
+   ],
+   "missing": "Ea4tg1ImsUA 音樂處理完成待 12/27 用觀看頁驗收"
   }
  },
  "log": [
@@ -1750,6 +1780,14 @@
     "sandbox 的 GH_TOKEN 無效，改用內建瀏覽器上傳頁"
    ],
    "fix": "無"
+  },
+  {
+   "d": "2026-12-26 15:00",
+   "done": "見 run",
+   "stuck": [
+    "編輯器套用後只顯示合成波形、無歌名條，無法分辨 12:00 那次是否已套用"
+   ],
+   "fix": "音樂驗收改看公開觀看頁 WebAudio（原檔 8.7 秒後無聲，有音樂就有聲）或 Studio 詳細資訊頁的音樂欄位"
   }
  ],
  "bgtest": [
@@ -1818,33 +1856,36 @@
    "v": "FqVZoBlUTYQ",
    "type": "G",
    "slot": 12,
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-25 22:00"
+   "shown": "未讀到（成效洞察只有續看比率）",
+   "chose": 57.3,
+   "avgpct": "約 48（觀看時間 3.0 小時÷1,508 次÷15 秒）",
+   "views": 1508,
+   "read_after": "2026-12-25 22:00",
+   "read_at": "2026-12-26 23:28"
   },
   {
    "d": "2026-12-22",
    "v": "SMi3F2Sdkj8",
    "type": "G",
    "slot": 18,
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-25 22:00"
+   "shown": "未讀到（成效洞察只有續看比率）",
+   "chose": 52.7,
+   "avgpct": "約 49（0.9 小時÷444 次÷15 秒）",
+   "views": 444,
+   "read_after": "2026-12-25 22:00",
+   "read_at": "2026-12-26 23:30"
   },
   {
    "d": "2026-12-22",
    "v": "c3sPLKDu-SI",
    "type": "G",
    "slot": 21,
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-25 22:00"
+   "shown": "未讀到（成效洞察只有續看比率）",
+   "chose": 47.4,
+   "avgpct": "約 43（1.2 小時÷672 次÷15 秒）",
+   "views": 672,
+   "read_after": "2026-12-25 22:00",
+   "read_at": "2026-12-26 23:31"
   },
   {
    "d": "2026-12-24",
@@ -2026,6 +2067,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-26T04:58:35.811Z",
+   "new": 0
+  },
+  "2026-12-26 15:00": {
+   "asof": "2026-12-26 23:25 台北（15:00 趟延後執行）",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-26T15:25:02.032Z",
    "new": 0
   }
  },
