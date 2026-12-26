@@ -339,6 +339,32 @@
    },
    "site_7d": 75,
    "channel_account": "idforbin（authuser=1）"
+  },
+  "2026-12-26": {
+   "asof": "2026-12-26 13:25 台北",
+   "subs": 6,
+   "shorts_total_content_list": 19733,
+   "top_video": {
+    "id": "IfULFtdTjaw",
+    "views": 2127
+   },
+   "videos_now": {
+    "bl9hQy5tR-M": 1574,
+    "K8ejoab4tVs": 1182,
+    "WNPRhyUf28c": 1182,
+    "Ei6WUSG3N2s": 631,
+    "IfULFtdTjaw": 2127
+   },
+   "sc": {
+    "asof": "2026-12-23",
+    "impr": 0,
+    "clicks": 0,
+    "indexed": 4,
+    "sitemap": "等待中，上次讀取 從未",
+    "src": "SEO 官方資料試算表"
+   },
+   "site_visits": "未讀",
+   "channel_account": "idforbin（authuser=1）"
   }
  },
  "gate": {
@@ -425,6 +451,12 @@
    "yt_comments": "未檢查（12:00 趟 0 則未回覆，本趟未開 Studio）",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-26 12:00": {
+   "yt_comments": "0 則未回覆（Studio 留言收件匣，idforbin）",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查（Search Console 全站 0 曝光）",
    "forms": "匿名薪資 0 筆"
   }
  },
@@ -950,6 +982,53 @@
    "s5": true,
    "hero": "hero/homego_hero.js.txt",
    "made_by": "12/25 對話（審片），每日排程不另做"
+  },
+  {
+   "bg": "G",
+   "d": "2026-12-26",
+   "slot": 12,
+   "id": "Ea4tg1ImsUA",
+   "url": "https://youtube.com/shorts/Ea4tg1ImsUA",
+   "line": "②月薪÷房貸（3 成線・雙薪）",
+   "topic": "980 萬房貸一年 38.9 萬；要壓在 3 成內年薪需 129.7 萬（P80 106、P90 143.9 → 不到 2 成）；兩個中位數 120.4 萬仍占 32%",
+   "title": "980 萬房貸要壓在 3 成內，年薪要多少？兩個中位數加起來也不夠 #房貸 #年薪 #shorts",
+   "status": "已公開 2026-12-26 13:2x（排程 11:25 那趟延後執行）",
+   "tags": [
+    "房貸試算",
+    "年薪中位數",
+    "雙薪",
+    "房貸三成",
+    "台灣房價"
+   ],
+   "music": "Arp Bounce（YouTube 音樂庫），尾端拖到約 8.7 秒，已送出、看到「編輯的影片正在處理中」；15:00 趟重開編輯器驗收",
+   "s5": true,
+   "five": {
+    "hero": "金色小房子 hero/homego_hero.js.txt",
+    "a1": "年薪要 129.7 萬，全台不到 2 成做得到（5.6 秒）",
+    "a2": "兩個中位數加起來 120.4 萬仍占 32%（9.0 秒）",
+    "end": 2.1,
+    "hook": "中位數房價 980 萬 vs 8 成的人繳不起",
+    "music_stop": "自製音軌 8.7 秒停；音樂庫歌拖到 8.7 秒"
+   },
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（時間）"
+     }
+    ]
+   },
+   "file": "ops/homego_2x_salary_1226.mp4",
+   "gen": "artifact df2d4ca3 hero/hg11.html.txt（r_v2.py＋snd.py）",
+   "made_by": "12/26 每日排程"
   }
  ],
  "articles": [
@@ -1347,6 +1426,13 @@
    "song": "India Fuse",
    "style": "world/upbeat",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-26",
+   "video": "Ea4tg1ImsUA",
+   "song": "Arp Bounce",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
@@ -1360,9 +1446,10 @@
   "12/26 確認 bl9hQy5tR-M 已公開、音軌有聲",
   "12/27 讀 K8ejoab4tVs bgtest",
   "12/28 照 RULES 第二十三節判定 B／G",
-  "SEO B：本週（12/21–12/27）已改 1 頁（12/25 首頁頁尾連結），14 天鎖到 2027-01-08；12/26–27 可再改 1 頁（看 taipei／tainan 為什麼已檢索未編入）",
+  "SEO B：本週（12/21–12/27）已改 1 頁；12/26 全站仍 0 曝光，依第三十八節 1① 只要求索引（taichung 已送），不改頁；tainan／taipei 已檢索未編入，等收錄",
   "舊風格庫存 ops/queue/20261223_edu.mp4、_tax、_tn 不照發，12/26 起改成 5 件事新風格再發",
-  "考慮加試算使用次數計數（結構性改動先問創辦人）"
+  "考慮加試算使用次數計數（結構性改動先問創辦人）",
+  "15:00：重開 Ea4tg1ImsUA 編輯器驗收 Arp Bounce（0–8.7 秒）"
  ],
  "run": {
   "2026-12-19 12:00": {
@@ -1526,6 +1613,17 @@
     "SEO（B）：本週已改 1 頁，不再改"
    ],
    "missing": "bl9hQy5tR-M 公開待 12/26 確認；taichung-empty-homes 要求建立索引待創辦人／下一趟"
+  },
+  "2026-12-26 12:00": {
+   "ran_at": "2026-12-26 12:58–13:30 台北（11:25 排程延後執行）",
+   "result": "成功（1 支 Short 已公開＋音樂已送出）",
+   "done": [
+    "互動：YT 0 則未回覆、薪資地圖 n=0",
+    "數字：Shorts 合計 19,733、訂閱 6；SC 到 12/23 0 曝光、已編入 4 頁",
+    "Short Ea4tg1ImsUA ②・背景 G・Arp Bounce 拖到 8.7 秒",
+    "SEO（B）：全站 0 曝光、不改頁；taichung-empty-homes 已要求建立索引（首頁已有要求，不重送）"
+   ],
+   "missing": "音樂驗收、造訪計數待 15:00"
   }
  },
  "log": [
@@ -1769,6 +1867,17 @@
    "avgpct": null,
    "views": null,
    "read_after": "2026-12-28 20:00"
+  },
+  {
+   "d": "2026-12-26",
+   "v": "Ea4tg1ImsUA",
+   "type": "G",
+   "slot": 12,
+   "shown": null,
+   "chose": null,
+   "avgpct": null,
+   "views": null,
+   "read_after": "2026-12-29 13:30"
   }
  ],
  "improvements": [
@@ -1906,6 +2015,18 @@
    "age": {},
    "src_at": "2026-12-25T07:25:49.785Z",
    "new": 0
+  },
+  "2026-12-26 12:00": {
+   "asof": "2026-12-26 12:58 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-26T04:58:35.811Z",
+   "new": 0
   }
  },
  "seo_edits": [
@@ -1917,5 +2038,5 @@
    "due": "2027-01-08"
   }
  ],
- "next_line": "②"
+ "next_line": "③"
 }
