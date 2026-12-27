@@ -405,6 +405,50 @@
    "sc": "未檢查（本趟未讀 Search Console；上次資料到 12/23 全站 0 曝光）",
    "site_visits": "未檢查",
    "channel_account": "idforbin（authuser=1）"
+  },
+  "2026-12-27 15:00": {
+   "asof": "2026-12-27 15:32 台北",
+   "videos_now": {
+    "uw6bOL3_qSE": 635,
+    "Ea4tg1ImsUA": 1085,
+    "bl9hQy5tR-M": 1706,
+    "K8ejoab4tVs": 1236,
+    "WNPRhyUf28c": 1183,
+    "Ei6WUSG3N2s": 630,
+    "IfULFtdTjaw": 2138,
+    "c3sPLKDu-SI": 672,
+    "SMi3F2Sdkj8": 448,
+    "FqVZoBlUTYQ": 1509,
+    "dSbrBxXAGMw": 1778,
+    "-58uPb_j7B8": 1686,
+    "DC4W31Pff1E": 1233,
+    "w5J5kGzNNVE": 1876,
+    "b9pBZ_gsP2s": 1968,
+    "ga9E2vP9xTA": 253,
+    "oX1TOsTBmTs": 1650
+   },
+   "shorts_total_content_list": 21686,
+   "top_video": {
+    "id": "IfULFtdTjaw",
+    "views": 2138
+   },
+   "subs_switcher": 7,
+   "sc": {
+    "asof": "2026-12-24",
+    "impr": 0,
+    "clicks": 0,
+    "indexed": 5,
+    "sitemap": "等待中，上次讀取 從未",
+    "src": "SEO 官方資料試算表（收錄查詢 2026-12-26 15:35）",
+    "note": "taichung-empty-homes.html 已編入（12/26 檢索）；taipei、tainan 已檢索未編入"
+   },
+   "site_visits": {
+    "2026-12-24": 4,
+    "2026-12-25": 4,
+    "2026-12-26": 2,
+    "2026-12-27": "0（至 15:27，後端沒有當天紀錄）"
+   },
+   "channel_account": "idforbin（authuser=1）"
   }
  },
  "gate": {
@@ -509,6 +553,13 @@
    "yt_comments": "內容清單留言數不變（-58uPb_j7B8 2、w5J5kGzNNVE 1、oX1TOsTBmTs 4），無新留言",
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆",
+   "agents": "未檢查"
+  },
+  "2026-12-27 15:00": {
+   "yt_comments": "Studio 未回覆篩選＝0 則；w5J5kGzNNVE 留言數 1→2（中午後多 1 則，內容未讀到）",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查（Search Console 全站 0 曝光）",
    "forms": "匿名薪資 0 筆",
    "agents": "未檢查"
   }
@@ -1102,7 +1153,7 @@
     "新北",
     "台灣房價"
    ],
-   "music": "Outer Space（YouTube 音樂庫，播放圖示＝免註明）：已加入、右端拖到約 8.7 秒、確認變更，看到「編輯的影片正在處理中」；15:00 趟驗收",
+   "music": "Electro Dollars（YouTube 音樂庫，0–8.7 秒），15:00 趟驗收通過：公開觀看頁 WebAudio 0.4–8.5 秒有聲、8.9 秒停、收尾音效正常。原本 12:00 趟加的 Outer Space 開頭約 9 秒幾乎無聲，且蓋掉原本音效，公開版 11:3x–約 15:45 前 9 秒等於無聲",
    "s5": true,
    "five": {
     "hero": "金色小房子 hero/homego_hero.js.txt",
@@ -1147,7 +1198,8 @@
    "review_applied": "loop.json 12/27 next：標題放縣市名＋薪資數字、第 0 秒先出現縣市名 → 標題「台中…年薪中位數 53.2 萬」，第 0 秒第一個字是「台中」",
    "file": "ops/homego_taichung_subsidy_1227.mp4",
    "gen": "hg12.html（改自 hero/hg10.html.txt，B 地圖亮台中＋新北）",
-   "made_by": "12/27 每日排程"
+   "made_by": "12/27 每日排程",
+   "views_1227_1532": 635
   }
  ],
  "articles": [
@@ -1556,9 +1608,10 @@
   {
    "d": "2026-12-27",
    "video": "uw6bOL3_qSE",
-   "song": "Outer Space",
+   "song": "Electro Dollars",
    "style": "electronic",
-   "license": "YouTube 音樂庫"
+   "license": "YouTube 音樂庫",
+   "note": "取代 Outer Space（開頭無聲）"
   }
  ],
  "music_missing": [
@@ -1773,6 +1826,21 @@
     "改善：影片說明第一行導到同主題文章，文章補同組數字接試算"
    ],
    "missing": "音樂驗收；Search Console、造訪計數本趟未讀"
+  },
+  "2026-12-27 15:00": {
+   "ran_at": "2026-12-27 15:25–15:5x 台北",
+   "result": "成功（12:00 已完成；今天這支的音樂有問題，已修好並驗收）",
+   "done": [
+    "互動：YT 未回覆 0、薪資地圖 n=0",
+    "uw6bOL3_qSE 已公開，15:32 為 635 次",
+    "音樂：發現公開版前 9 秒無聲，改用 Electro Dollars，公開頁驗收通過",
+    "Ea4tg1ImsUA（12/26）公開頁驗收：音樂正常",
+    "Search Console 到 12/24：0 曝光、已編入 5 頁（台中文章已收錄）",
+    "造訪 12/24 4、12/25 4、12/26 2、12/27 至 15:27 0",
+    "bgtest K8ejoab4tVs（G）續看 46.0%、平均觀看 82%",
+    "SEO B：本週已改 2 頁已滿，不改"
+   ],
+   "missing": "第 7 點發片後互動未做"
   }
  },
  "log": [
@@ -1913,6 +1981,14 @@
    "done": "見 run",
    "stuck": [],
    "fix": "學到：Home Go 有縣市名的題目穩在 1,500–2,100，沒縣市的薪水題 444–1,056；昨天 ② 雙薪那支 1,056（滿 22 小時）仍低於縣市題。今天照檢討把縣市名放第 0 秒與標題、薪資數字放標題。下一支（④年薪中位數）也要點名一個縣市（例：某縣市年薪中位數 vs 全國），不做全國平均題；滿 20 小時看這支是否回到 1,500 以上。"
+  },
+  {
+   "d": "2026-12-27 15:00",
+   "done": "見 run",
+   "stuck": [
+    "Outer Space 開頭約 9 秒無聲，蓋掉原本音效；12:00 只看到「正在處理中」就算送出，沒先看波形"
+   ],
+   "fix": "影片成效：今天這支公開 4 小時 635 次，但前 9 秒無聲，成績不能拿來判斷縣市題好不好，明天看時要註明。下一支（④年薪中位數）標題前 4 個字與第 0 秒都放一個縣市名＋薪資數字；加歌存檔前先在時間軸看那段波形是否從 0 秒就有，處理完當趟就用公開頁量音量。Outer Space 不再使用。"
   }
  ],
  "bgtest": [
@@ -2017,11 +2093,13 @@
    "v": "K8ejoab4tVs",
    "type": "G",
    "slot": 12,
-   "shown": null,
-   "chose": null,
-   "avgpct": null,
-   "views": null,
-   "read_after": "2026-12-27 12:30"
+   "shown": "未讀到（成效洞察只有續看比率）",
+   "chose": 46.0,
+   "avgpct": 82,
+   "views": 1247,
+   "read_after": "2026-12-27 12:30",
+   "engaged": 561,
+   "read_at": "2026-12-27 15:34"
   },
   {
    "d": "2026-12-25",
@@ -2071,6 +2149,11 @@
    "d": "2026-12-24",
    "what": "annual-salary-median.html 年齡段落加錨點 #age，今天影片說明欄直接連到年齡表",
    "why": "YT 累計 1.6 萬觀看、網站一天約 10 人；看年齡影片的人點連結直接落在年齡那一段，不用往下找"
+  },
+  {
+   "d": "2026-12-27 15:00",
+   "what": "今天這支 Short 換掉開頭無聲的配樂（Outer Space → Electro Dollars）",
+   "why": "公開版 0–9 秒音量趨近 0，會讓人滑掉"
   }
  ],
  "salary": {
@@ -2216,6 +2299,18 @@
    "ind": {},
    "age": {},
    "src_at": "2026-12-27T03:33:50.459Z",
+   "new": 0
+  },
+  "2026-12-27 15:00": {
+   "asof": "2026-12-27 15:26 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-27T07:26:01.095Z",
    "new": 0
   }
  },
