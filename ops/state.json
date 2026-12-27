@@ -375,6 +375,36 @@
    "channel_account": "idforbin（authuser=1）",
    "site_7d": 63,
    "subs_switcher": 7
+  },
+  "2026-12-27": {
+   "asof": "2026-12-27 11:31 台北",
+   "shorts_total_content_list": 21016,
+   "top_video": {
+    "id": "IfULFtdTjaw",
+    "views": 2138
+   },
+   "videos_now": {
+    "Ea4tg1ImsUA": 1056,
+    "bl9hQy5tR-M": 1703,
+    "K8ejoab4tVs": 1235,
+    "WNPRhyUf28c": 1183,
+    "Ei6WUSG3N2s": 630,
+    "IfULFtdTjaw": 2138,
+    "c3sPLKDu-SI": 672,
+    "SMi3F2Sdkj8": 448,
+    "FqVZoBlUTYQ": 1509,
+    "dSbrBxXAGMw": 1777,
+    "-58uPb_j7B8": 1686,
+    "DC4W31Pff1E": 1232,
+    "w5J5kGzNNVE": 1876,
+    "b9pBZ_gsP2s": 1968,
+    "ga9E2vP9xTA": 253,
+    "oX1TOsTBmTs": 1650
+   },
+   "subs_switcher": 7,
+   "sc": "未檢查（本趟未讀 Search Console；上次資料到 12/23 全站 0 曝光）",
+   "site_visits": "未檢查",
+   "channel_account": "idforbin（authuser=1）"
   }
  },
  "gate": {
@@ -474,6 +504,13 @@
    "salary_map": "n=0（無新筆數）",
    "share_params": "未檢查",
    "forms": "匿名薪資 0 筆"
+  },
+  "2026-12-27 12:00": {
+   "yt_comments": "內容清單留言數不變（-58uPb_j7B8 2、w5J5kGzNNVE 1、oX1TOsTBmTs 4），無新留言",
+   "salary_map": "n=0（無新筆數）",
+   "share_params": "未檢查",
+   "forms": "匿名薪資 0 筆",
+   "agents": "未檢查"
   }
  },
  "shorts": [
@@ -1047,6 +1084,70 @@
    "made_by": "12/26 每日排程",
    "views_1226_2330": 1001,
    "retain_1226": 49.9
+  },
+  {
+   "bg": "B",
+   "d": "2026-12-27",
+   "slot": 12,
+   "id": "uw6bOL3_qSE",
+   "url": "https://youtube.com/shorts/uw6bOL3_qSE",
+   "line": "③租屋支持政策數字（租金補貼核定戶數）",
+   "topic": "114 年租金補貼核定：台中 214,181 戶 vs 新北 148,625 戶（多 65,556）；全台 960,726 戶，台中占 22.3%（每 4.5 戶 1 戶）；台中上班年薪中位數 53.2 萬六都最低",
+   "title": "台中領租金補貼 21.4 萬戶，比新北還多？年薪中位數只有 53.2 萬 #台中 #租金補貼 #shorts",
+   "status": "已公開 2026-12-27 11:3x",
+   "tags": [
+    "台中",
+    "租金補貼",
+    "年薪中位數",
+    "新北",
+    "台灣房價"
+   ],
+   "music": "Outer Space（YouTube 音樂庫，播放圖示＝免註明）：已加入、右端拖到約 8.7 秒、確認變更，看到「編輯的影片正在處理中」；15:00 趟驗收",
+   "s5": true,
+   "five": {
+    "hero": "金色小房子 hero/homego_hero.js.txt",
+    "hook": "台中人比新北少 vs 領租補卻比較多？（A 6.6 千／B 6.6 萬）",
+    "a1": "多 6.6 萬戶（5.2 秒）",
+    "a2": "全台每 4.5 戶領租補就有 1 戶在台中＋台中年薪中位數 53.2 萬六都最低（9.0 秒）",
+    "end": 2.2,
+    "music_stop": "自製音軌 8.7 秒停；音樂庫歌拖到 8.7 秒"
+   },
+   "self_score7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（時間）"
+     }
+    ]
+   },
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "發片後停留互動未做（時間）"
+     }
+    ]
+   },
+   "review_applied": "loop.json 12/27 next：標題放縣市名＋薪資數字、第 0 秒先出現縣市名 → 標題「台中…年薪中位數 53.2 萬」，第 0 秒第一個字是「台中」",
+   "file": "ops/homego_taichung_subsidy_1227.mp4",
+   "gen": "hg12.html（改自 hero/hg10.html.txt，B 地圖亮台中＋新北）",
+   "made_by": "12/27 每日排程"
   }
  ],
  "articles": [
@@ -1451,6 +1552,13 @@
    "song": "Arp Bounce",
    "style": "electronic",
    "license": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-27",
+   "video": "uw6bOL3_qSE",
+   "song": "Outer Space",
+   "style": "electronic",
+   "license": "YouTube 音樂庫"
   }
  ],
  "music_missing": [
@@ -1460,11 +1568,10 @@
   "FqVZoBlUTYQ（12/22 15:1x 有波形、歌名未顯示）"
  ],
  "queue": [
-  "12/27：Ea4tg1ImsUA 用公開觀看頁 WebAudio 驗 Arp Bounce（12/26 23:30 重加）",
-  "12/27 讀 K8ejoab4tVs bgtest",
-  "12/28 照 RULES 第二十三節判定 B／G",
-  "SEO B：本週（12/21–12/27）已改 1 頁；12/26 全站仍 0 曝光，依第三十八節 1① 只要求索引（taichung 已送），不改頁；tainan／taipei 已檢索未編入，等收錄",
-  "舊風格庫存 ops/queue/20261223_edu.mp4、_tax、_tn 不照發，12/26 起改成 5 件事新風格再發",
+  "12/28 照 RULES 第二十三節判定 B／G（s5 相同才比，不到 2 支就延到 1/4）",
+  "15:00 驗收 uw6bOL3_qSE 音樂（公開頁 WebAudio：原檔 8.7–9.0 秒無聲）",
+  "SEO B：本週（12/21–12/27）已改 2 頁（首頁、台中文章），已滿；下週一起再選",
+  "舊風格庫存 ops/queue/20261223_edu.mp4、_tax、_tn 不照發，改成 5 件事新風格再發",
   "考慮加試算使用次數計數（結構性改動先問創辦人）"
  ],
  "run": {
@@ -1654,6 +1761,18 @@
     "SEO（B）：本週已改 1 頁、全站 0 曝光，不再改"
    ],
    "missing": "Ea4tg1ImsUA 音樂處理完成待 12/27 用觀看頁驗收"
+  },
+  "2026-12-27 12:00": {
+   "ran_at": "2026-12-27 11:25–11:4x 台北",
+   "result": "大致完成（音樂待 15:00 驗收）",
+   "done": [
+    "互動：YT 無新留言、薪資地圖 n=0",
+    "Short uw6bOL3_qSE 公開（③、背景 B、5 件事）",
+    "音樂 Outer Space 已送出處理中",
+    "SEO B：taichung-empty-homes.html 補數字並連試算（本週第 2 頁，已滿）",
+    "改善：影片說明第一行導到同主題文章，文章補同組數字接試算"
+   ],
+   "missing": "音樂驗收；Search Console、造訪計數本趟未讀"
   }
  },
  "log": [
@@ -1788,6 +1907,12 @@
     "編輯器套用後只顯示合成波形、無歌名條，無法分辨 12:00 那次是否已套用"
    ],
    "fix": "音樂驗收改看公開觀看頁 WebAudio（原檔 8.7 秒後無聲，有音樂就有聲）或 Studio 詳細資訊頁的音樂欄位"
+  },
+  {
+   "d": "2026-12-27 12:00",
+   "done": "見 run",
+   "stuck": [],
+   "fix": "學到：Home Go 有縣市名的題目穩在 1,500–2,100，沒縣市的薪水題 444–1,056；昨天 ② 雙薪那支 1,056（滿 22 小時）仍低於縣市題。今天照檢討把縣市名放第 0 秒與標題、薪資數字放標題。下一支（④年薪中位數）也要點名一個縣市（例：某縣市年薪中位數 vs 全國），不做全國平均題；滿 20 小時看這支是否回到 1,500 以上。"
   }
  ],
  "bgtest": [
@@ -2080,6 +2205,18 @@
    "age": {},
    "src_at": "2026-12-26T15:25:02.032Z",
    "new": 0
+  },
+  "2026-12-27 12:00": {
+   "asof": "2026-12-27 11:34 台北",
+   "n": 0,
+   "min": 10,
+   "med": null,
+   "work": {},
+   "live": {},
+   "ind": {},
+   "age": {},
+   "src_at": "2026-12-27T03:33:50.459Z",
+   "new": 0
   }
  },
  "seo_edits": [
@@ -2089,7 +2226,14 @@
    "w": "首頁頁尾加 6 篇文章的靜態連結（原本只有地圖點縣市時由程式產生）；起因：taichung-empty-homes 在 Search Console 是「Google 無法辨識的網址」、sitemap 從未讀取",
    "b": "首頁已編入；全站 28 天曝光 0、點擊 0（資料到 12/22）；taichung 未被發現、taipei／tainan 已檢索未編入",
    "due": "2027-01-08"
+  },
+  {
+   "d": "2026-12-27",
+   "url": "https://tw-home-go.github.io/taichung-empty-homes.html",
+   "w": "「為什麼台中特別缺？」段：6.5 萬戶更正為 65,556 戶（約 6.6 萬）；補台中占全台租補 22.3%（每 4.5 戶 1 戶）與台中上班年薪中位數 53.2 萬六都最低，連到年薪試算頁；dateModified 改 12/27。起因：當天 Short 導到這頁，讓影片與文章數字一致並接到試算",
+   "b": "全站 28 天曝光 0、點擊 0（資料到 12/23）；此頁未被發現",
+   "due": "2027-01-10"
   }
  ],
- "next_line": "③"
+ "next_line": "④"
 }
